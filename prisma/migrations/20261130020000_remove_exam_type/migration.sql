@@ -1,0 +1,1 @@
+ALTER TABLE "Exam" DROP COLUMN "type";

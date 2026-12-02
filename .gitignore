@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Obsolete database left locked by a previous local dev process; it is not used.
+prisma/preguntas.db
+
+# Local learning history. Each clone creates its own progress database.
+prisma/progress.db
+prisma/progress.db-*

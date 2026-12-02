@@ -1,0 +1,125 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./questions.db"
+}
+
+model Certification {
+  id        Int                     @id @default(autoincrement())
+  name      String
+  provider  String
+  code      String
+  version   String
+  topics    Topic[]
+  questions QuestionCertification[]
+  exams     Exam[]
+
+  @@unique([provider, code, version])
+}
+
+model Topic {
+  id              Int           @id @default(autoincrement())
+  certificationId Int
+  name            String
+  certification   Certification @relation(fields: [certificationId], references: [id], onDelete: Cascade)
+  questions       QuestionTopic[]
+
+  @@unique([certificationId, name])
+}
+
+model Question {
+  id                 Int                     @id @default(autoincrement())
+  prompt             String
+  type               String
+  difficulty         String
+  explanation        String?
+  status             String                  @default("draft")
+  updatedAt          DateTime                @updatedAt
+  answers            Answer[]
+  certifications     QuestionCertification[]
+  topics             QuestionTopic[]
+  mediaResources     MediaResource[]
+  exams              ExamQuestion[]
+}
+
+model Source {
+  id     Int    @id @default(autoincrement())
+  type   String
+  name   String
+  url    String?
+  exams  Exam[]
+
+  @@unique([type, name])
+}
+
+model Exam {
+  id              Int            @id @default(autoincrement())
+  sourceId        Int
+  certificationId Int
+  title           String
+  description     String?
+  source          Source         @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  certification   Certification  @relation(fields: [certificationId], references: [id], onDelete: Cascade)
+  questions       ExamQuestion[]
+
+  @@unique([sourceId, title])
+}
+
+model ExamQuestion {
+  examId     Int
+  questionId Int
+  order      Int
+  exam       Exam     @relation(fields: [examId], references: [id], onDelete: Cascade)
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@id([examId, questionId])
+  @@unique([examId, order])
+}
+
+model Answer {
+  id             Int             @id @default(autoincrement())
+  questionId     Int
+  text           String
+  isCorrect      Boolean         @default(false)
+  order          Int
+  question       Question        @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  mediaResources MediaResource[]
+
+  @@unique([questionId, order])
+}
+
+model QuestionCertification {
+  questionId      Int
+  certificationId Int
+  question        Question      @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  certification   Certification @relation(fields: [certificationId], references: [id], onDelete: Cascade)
+
+  @@id([questionId, certificationId])
+}
+
+model QuestionTopic {
+  questionId Int
+  topicId    Int
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  topic      Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@id([questionId, topicId])
+}
+
+model MediaResource {
+  id         Int       @id @default(autoincrement())
+  questionId Int?
+  answerId   Int?
+  type       String
+  url        String
+  altText    String?
+  order      Int       @default(0)
+  question   Question? @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  answer     Answer?   @relation(fields: [answerId], references: [id], onDelete: Cascade)
+
+  @@index([questionId, order])
+  @@index([answerId, order])
+}
