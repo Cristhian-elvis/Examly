@@ -1,0 +1,1 @@
+ALTER TABLE "Source" DROP COLUMN "url";

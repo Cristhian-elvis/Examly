@@ -1,5 +1,1 @@
-import { redirect } from "next/navigation";
-
-export default function HomePage(): never {
-  redirect("/selection");
-}
+export default function HomePage(): React.JSX.Element { return <main />; }

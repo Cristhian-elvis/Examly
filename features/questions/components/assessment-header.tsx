@@ -29,7 +29,7 @@ export function AssessmentHeader({ certifications, exams, certificationId, examI
       <div className="assessment-title">
         <span className="assessment-mode">{mode} assessment</span>
         <strong>{certification?.name}</strong>
-        <span className="assessment-exam">{exam?.title}</span>
+        <span className="assessment-exam">{exam?.selectionMode === "blueprint" ? `${exam.title} · Random ${exam.totalQuestions}-question set` : exam?.title}</span>
       </div>
       <div className="assessment-progress"><span>Question {questionIndex + 1} / {totalQuestions}</span><div aria-label={`${progress}% complete`} className="progress-track"><span style={{ width: `${progress}%` }} /></div><span>{progress}%</span></div>
     </div>

@@ -1,27 +1,3 @@
-import type { AssessmentMode, Certification, Exam } from "../types";
-
-interface AssessmentSetupProps {
-  certifications: Certification[];
-  exams: Exam[];
-  certificationId: string;
-  examId: string;
-  mode: AssessmentMode;
-  isStarting: boolean;
-  onCertificationSelect: (id: string) => void;
-  onExamSelect: (id: string) => void;
-  onModeSelect: (mode: Exclude<AssessmentMode, "">) => void;
-  onBack: () => void;
-  onStart: () => void;
-}
-
-export function AssessmentSetup({ certifications, exams, certificationId, examId, mode, isStarting, onCertificationSelect, onExamSelect, onModeSelect, onBack, onStart }: AssessmentSetupProps) {
-  const certification = certifications.find((item) => item.id === Number(certificationId));
-  const exam = exams.find((item) => item.id === Number(examId));
-  const context = <dl className="setup-context">{certification && <div><dt>Certification</dt><dd>{certification.code} — {certification.name}</dd></div>}{exam && <div><dt>Exam</dt><dd>{exam.title}</dd></div>}{mode && <div><dt>Mode</dt><dd>{mode}</dd></div>}</dl>;
-
-  if (!certificationId) return <section className="assessment-setup"><span className="setup-step">Step 1 of 3</span><h1>Choose a certification</h1><p>Start by selecting the certification you want to prepare for.</p><label>Certification<select autoFocus value="" onChange={(event) => onCertificationSelect(event.target.value)}><option value="">Select a certification</option>{certifications.map((item) => <option key={item.id} value={item.id}>{item.code} — {item.name}</option>)}</select></label></section>;
-
-  if (!examId) return <section className="assessment-setup"><span className="setup-step">Step 2 of 3</span><h1>Choose an exam</h1>{context}<p>Select the question set you want to attempt.</p><label>Exam<select autoFocus value="" onChange={(event) => onExamSelect(event.target.value)}><option value="">Select an exam</option>{exams.map((item) => <option key={item.id} value={item.id}>{item.title}</option>)}</select></label><button className="setup-back" onClick={onBack}>← Back</button></section>;
-
-  return <section className="assessment-setup"><span className="setup-step">Step 3 of 3</span><h1>Choose a mode</h1>{context}<p>Practice reveals feedback as you go. Exam reveals your score at the end.</p><label>Mode<select autoFocus value={mode} onChange={(event) => onModeSelect(event.target.value as Exclude<AssessmentMode, "">)}><option value="">Select a mode</option><option value="practice">Practice</option><option value="exam">Exam</option></select></label><div className="setup-actions"><button className="setup-back" onClick={onBack}>← Back</button>{mode && <button className="setup-start" disabled={isStarting} onClick={onStart}>{isStarting ? "Starting…" : "Start assessment →"}</button>}</div></section>;
-}
+import type { AssessmentMode, Certification, Source } from "../types";
+interface Props { certifications: Certification[]; sources: Source[]; certificationId: string; sourceId: string; mode: AssessmentMode; error: string | null; isStarting: boolean; onCertificationSelect: (id: string) => void; onSourceSelect: (id: string) => void; onModeSelect: (mode: Exclude<AssessmentMode, "">) => void; onBack: () => void; onStart: () => void; }
+export function AssessmentSetup(p: Props) { if (!p.certificationId) return <section className="catalog"><h1>Choose your certification</h1><input placeholder="⌕  Search exams..." /><div className="cert-grid">{p.certifications.map((x) => <button key={x.id} onClick={() => p.onCertificationSelect(String(x.id))}><strong>{x.code}</strong><span>{x.name}</span><b>→</b></button>)}</div></section>; if (!p.sourceId) return <section className="source-page"><button className="source-back" onClick={p.onBack}>← Back</button><h1>Choose question bank</h1><p>Select all questions for this certification or a source-specific bank.</p><div className="source-cards"><button onClick={() => p.onSourceSelect("bank")}><i>▦</i><h2>Question bank</h2><p>All available questions for this certification.</p><b>Choose →</b></button>{p.sources.map((source) => <button key={source.id} onClick={() => p.onSourceSelect(String(source.id))}><i>◈</i><h2>{source.name}</h2><p>Practice only questions from this source.</p><b>Choose →</b></button>)}</div></section>; return <section className="mode-page"><h1>Session type <small>3 modes</small></h1><div className="mode-cards"><button className={p.mode === "practice" ? "selected" : ""} onClick={() => p.onModeSelect("practice")}><h2>Practice</h2><b>RULE ENGINE</b><p>Build confidence with feedback and explanations while you practice.</p></button><button className={p.mode === "exam" ? "selected" : ""} onClick={() => p.onModeSelect("exam")}><h2>Exam Mode</h2><b>QUESTION BANK</b><p>Timed simulation with answers revealed when you finish.</p></button><button><h2>Topic</h2><b>COMING SOON</b><p>Focus on one or more topics.</p></button></div>{p.error && <p className="setup-error" role="alert">{p.error}</p>}<div className="mode-footer"><button onClick={p.onBack} disabled={p.isStarting}>← Back</button>{p.mode && <button className="setup-start" disabled={p.isStarting} onClick={p.onStart}>{p.isStarting ? "Preparing exam…" : "Begin Exam →"}</button>}</div></section>; }

@@ -19,10 +19,11 @@ export interface Certification {
   code: string;
 }
 
-export interface Exam {
+export interface Source {
   id: number;
-  title: string;
+  name: string;
 }
+export interface Exam { id: number; title: string; totalQuestions: number | null; selectionMode: string; }
 
 export type AssessmentMode = "" | "practice" | "exam";
 

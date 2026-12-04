@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
+import { AppNavigation } from "@/features/layout/components/app-navigation";
 
 export const metadata: Metadata = {
   title: "Examly | Banco de preguntas",
@@ -14,7 +15,7 @@ interface RootLayoutProps {
 export default function RootLayout({ children }: RootLayoutProps): ReactNode {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body><AppNavigation />{children}</body>
     </html>
   );
 }

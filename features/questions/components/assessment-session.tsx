@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { AssessmentHeader } from "./assessment-header";
 import { AssessmentNavigation } from "./assessment-navigation";
@@ -9,9 +9,9 @@ import { QuestionPalette } from "./question-palette";
 import { isMultipleChoice } from "../question-utils";
 import type { Certification, Exam, Question } from "../types";
 
-interface AssessmentSessionProps { certificationId: string; examId: string; mode: "practice" | "exam"; }
+interface AssessmentSessionProps { attemptId: string; certificationId: string; sourceId: string; mode: "practice" | "exam"; }
 
-export function AssessmentSession({ certificationId, examId, mode }: AssessmentSessionProps) {
+export function AssessmentSession({ attemptId: attemptIdParam, certificationId, sourceId, mode }: AssessmentSessionProps) {
   const router = useRouter();
   const [questions, setQuestions] = useState<Question[]>([]);
   const [certifications, setCertifications] = useState<Certification[]>([]);
@@ -24,16 +24,33 @@ export function AssessmentSession({ certificationId, examId, mode }: AssessmentS
   const [practiceComplete, setPracticeComplete] = useState(false);
   const [elapsedSeconds, setElapsedSeconds] = useState(0);
   const [isSavingAttempt, setIsSavingAttempt] = useState(false);
+  const [attemptId] = useState<number | null>(Number(attemptIdParam));
   const [error, setError] = useState<string | null>(null);
+  const hasStartedAttempt = useRef(false);
 
   useEffect(() => {
+    if (hasStartedAttempt.current) return;
+    hasStartedAttempt.current = true;
     void fetch("/api/certifications").then((response) => response.json()).then((data: { certifications: Certification[] }) => setCertifications(data.certifications)).catch(() => setError("Unable to load assessment details."));
-    void fetch(`/api/exams?certificationId=${certificationId}`).then((response) => response.json()).then((data: { exams: Exam[] }) => setExams(data.exams)).catch(() => setError("Unable to load assessment details."));
-    void fetch(`/api/questions?examId=${examId}`).then((response) => response.json()).then((data: { questions: Question[] }) => {
-      setQuestions(data.questions);
-      setVisitedQuestions(data.questions[0] ? { [data.questions[0].id]: true } : {});
-    }).catch(() => setError("Unable to load questions."));
-  }, [certificationId, examId]);
+    try {
+      const storedQuestions = sessionStorage.getItem(`attempt:${attemptIdParam}`);
+      const attemptQuestions = storedQuestions ? JSON.parse(storedQuestions) as Question[] : null;
+      if (!attemptQuestions?.length) throw new Error("This assessment session is no longer available. Please start it again.");
+      setQuestions(attemptQuestions);
+      setVisitedQuestions({ [attemptQuestions[0].id]: true });
+      void fetch(`/api/questions/explanations?ids=${attemptQuestions.map((question) => question.id).join(",")}`)
+        .then((response) => response.ok ? response.json() : null)
+        .then((data: { explanations?: Record<string, string | null> } | null) => {
+          if (!data?.explanations) return;
+          setQuestions((current) => current.map((question) => ({
+            ...question,
+            explanation: data.explanations?.[String(question.id)] ?? question.explanation,
+          })));
+        });
+    } catch (caughtError) {
+      setError(caughtError instanceof Error ? caughtError.message : "Unable to load questions.");
+    }
+  }, [attemptIdParam]);
 
   const question = questions[index];
   const selected = question ? responses[question.id] ?? [] : [];
@@ -63,11 +80,11 @@ export function AssessmentSession({ certificationId, examId, mode }: AssessmentS
   };
 
   const finishAssessment = async (): Promise<void> => {
-    if (isSavingAttempt) return;
+    if (isSavingAttempt || !attemptId) return;
     setIsSavingAttempt(true);
     setError(null);
     try {
-      const response = await fetch("/api/attempts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ examId: Number(examId), mode, durationSeconds: elapsedSeconds, responses: questions.map((item) => ({ questionId: item.id, selectedAnswerIds: responses[item.id] ?? [] })) }) });
+      const response = await fetch("/api/attempts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ attemptId, durationSeconds: elapsedSeconds, responses: questions.map((item) => ({ questionId: item.id, selectedAnswerIds: responses[item.id] ?? [] })) }) });
       const data = await response.json() as { attempt?: { scorePercent: number }; error?: string };
       if (!response.ok || !data.attempt) throw new Error(data.error ?? "Unable to save the attempt.");
       if (mode === "practice") setPracticeComplete(true); else setScore(data.attempt.scorePercent);
@@ -79,7 +96,7 @@ export function AssessmentSession({ certificationId, examId, mode }: AssessmentS
   if (error) return <p className="message error">{error}</p>;
   if (!question) return <p className="message">Loading assessment…</p>;
   return <>
-    <AssessmentHeader certificationId={certificationId} certifications={certifications} examId={examId} elapsedSeconds={elapsedSeconds} exams={exams} mode={mode} questionIndex={index} totalQuestions={questions.length} onExit={() => router.push("/selection")} />
+    <AssessmentHeader certificationId={certificationId} certifications={certifications} examId={sourceId} elapsedSeconds={elapsedSeconds} exams={exams} mode={mode} questionIndex={index} totalQuestions={questions.length} onExit={() => router.push("/selection")} />
     {score !== null && <section className="result"><h2>Exam completed</h2><p>Your final score is <strong>{score}%</strong>.</p></section>}
     {practiceComplete && <section className="result"><h2>Practice completed</h2><p>You reviewed all {questions.length} questions.</p></section>}
     {isActive && <main className="assessment-layout"><AssessmentQuestion question={question} questionIndex={index} totalQuestions={questions.length} selected={selected} mode={mode} validated={validated} onAnswerSelect={selectAnswer} /><QuestionPalette currentIndex={index} mode={mode} questions={questions} responses={responses} validatedQuestions={validatedQuestions} visitedQuestions={visitedQuestions} onQuestionSelect={navigateToQuestion} /></main>}

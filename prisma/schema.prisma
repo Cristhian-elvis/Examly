@@ -14,20 +14,25 @@ model Certification {
   code      String
   version   String
   topics    Topic[]
-  questions QuestionCertification[]
-  exams     Exam[]
+  questions Question[]
+  sources   Source[]
+  bankQuestionCount Int @default(20)
 
   @@unique([provider, code, version])
+  @@map("certifications")
 }
 
 model Topic {
   id              Int           @id @default(autoincrement())
   certificationId Int
   name            String
+  minQuestionPercent Int?
+  maxQuestionPercent Int?
   certification   Certification @relation(fields: [certificationId], references: [id], onDelete: Cascade)
   questions       QuestionTopic[]
 
   @@unique([certificationId, name])
+  @@map("topics")
 }
 
 model Question {
@@ -37,47 +42,29 @@ model Question {
   difficulty         String
   explanation        String?
   status             String                  @default("draft")
+  certificationId    Int
+  sourceId           Int?
   updatedAt          DateTime                @updatedAt
   answers            Answer[]
-  certifications     QuestionCertification[]
+  certification      Certification           @relation(fields: [certificationId], references: [id], onDelete: Cascade)
+  source             Source?                 @relation(fields: [sourceId], references: [id], onDelete: SetNull)
   topics             QuestionTopic[]
   mediaResources     MediaResource[]
-  exams              ExamQuestion[]
+
+  @@map("questions")
 }
 
 model Source {
-  id     Int    @id @default(autoincrement())
-  type   String
-  name   String
-  url    String?
-  exams  Exam[]
-
-  @@unique([type, name])
-}
-
-model Exam {
-  id              Int            @id @default(autoincrement())
-  sourceId        Int
+  id              Int           @id @default(autoincrement())
   certificationId Int
-  title           String
-  description     String?
-  source          Source         @relation(fields: [sourceId], references: [id], onDelete: Cascade)
-  certification   Certification  @relation(fields: [certificationId], references: [id], onDelete: Cascade)
-  questions       ExamQuestion[]
+  name            String
+  certification   Certification @relation(fields: [certificationId], references: [id], onDelete: Cascade)
+  questions       Question[]
 
-  @@unique([sourceId, title])
+  @@unique([certificationId, name])
+  @@map("sources")
 }
 
-model ExamQuestion {
-  examId     Int
-  questionId Int
-  order      Int
-  exam       Exam     @relation(fields: [examId], references: [id], onDelete: Cascade)
-  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
-
-  @@id([examId, questionId])
-  @@unique([examId, order])
-}
 
 model Answer {
   id             Int             @id @default(autoincrement())
@@ -89,16 +76,9 @@ model Answer {
   mediaResources MediaResource[]
 
   @@unique([questionId, order])
+  @@map("answers")
 }
 
-model QuestionCertification {
-  questionId      Int
-  certificationId Int
-  question        Question      @relation(fields: [questionId], references: [id], onDelete: Cascade)
-  certification   Certification @relation(fields: [certificationId], references: [id], onDelete: Cascade)
-
-  @@id([questionId, certificationId])
-}
 
 model QuestionTopic {
   questionId Int
@@ -107,6 +87,7 @@ model QuestionTopic {
   topic      Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
 
   @@id([questionId, topicId])
+  @@map("question_topics")
 }
 
 model MediaResource {
@@ -122,4 +103,5 @@ model MediaResource {
 
   @@index([questionId, order])
   @@index([answerId, order])
+  @@map("media_resources")
 }

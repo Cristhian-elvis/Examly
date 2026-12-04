@@ -39,7 +39,7 @@ export function AttemptHistory(): React.JSX.Element {
       {attempts.map((attempt) => <article className="history-item" key={attempt.id}>
         <div className="history-score"><strong>{attempt.scorePercent}%</strong><span>{attempt.correctAnswers}/{attempt.totalQuestions} correct</span></div>
         <div className="history-details"><span className="history-mode">{attempt.mode}</span><h2>{attempt.examTitle}</h2><p>{attempt.certificationCode} · {attempt.certificationName}</p></div>
-        <div className="history-meta"><time dateTime={attempt.completedAt}>{formatDate(attempt.completedAt)}</time><span>{formatDuration(attempt.durationSeconds)}</span></div>
+        <div className="history-meta"><time dateTime={attempt.completedAt}>{formatDate(attempt.completedAt)}</time><span>{formatDuration(attempt.durationSeconds)}</span><Link className="history-review" href={`/history/${attempt.id}`}>Review answers</Link></div>
       </article>)}
     </section>}
   </main>;

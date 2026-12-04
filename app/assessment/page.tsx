@@ -2,12 +2,12 @@ import { redirect } from "next/navigation";
 import { AssessmentSession } from "@/features/questions/components/assessment-session";
 
 interface AssessmentPageProps {
-  searchParams: Promise<{ certificationId?: string; examId?: string; mode?: string }>;
+  searchParams: Promise<{ certificationId?: string; sourceId?: string; mode?: string; attemptId?: string }>;
 }
 
 export default async function AssessmentPage({ searchParams }: AssessmentPageProps) {
-  const { certificationId, examId, mode } = await searchParams;
-  if (!Number.isInteger(Number(examId)) || !Number.isInteger(Number(certificationId)) || (mode !== "practice" && mode !== "exam")) redirect("/selection");
+  const { certificationId, sourceId, mode, attemptId } = await searchParams;
+  if (!Number.isInteger(Number(certificationId)) || (!Number.isInteger(Number(sourceId)) && sourceId !== "bank") || (mode !== "practice" && mode !== "exam") || !Number.isInteger(Number(attemptId))) redirect("/selection");
 
-  return <main className="question-page"><AssessmentSession certificationId={certificationId!} examId={examId!} mode={mode as "practice" | "exam"} /></main>;
+  return <main className="question-page"><AssessmentSession attemptId={attemptId!} certificationId={certificationId!} sourceId={sourceId!} mode={mode as "practice" | "exam"} /></main>;
 }

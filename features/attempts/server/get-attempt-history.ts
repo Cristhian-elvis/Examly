@@ -1,49 +1,5 @@
 import type { AttemptHistoryItem } from "@/features/attempts/types";
 import { prisma } from "@/lib/prisma";
 import { ensureProgressDatabase, progress } from "@/lib/progress";
-
-interface AttemptRow {
-  id: number;
-  exam_id: number;
-  mode: "practice" | "exam";
-  completed_at: string;
-  duration_seconds: number;
-  total_questions: number;
-  correct_answers: number;
-  score_percent: number;
-}
-
-export async function getAttemptHistory(): Promise<AttemptHistoryItem[]> {
-  await ensureProgressDatabase();
-  const attempts = await progress.$queryRaw<AttemptRow[]>`
-    SELECT "id", "exam_id", "mode", "completed_at", "duration_seconds", "total_questions", "correct_answers", "score_percent"
-    FROM "Attempt"
-    ORDER BY "completed_at" DESC, "id" DESC
-  `;
-
-  if (!attempts.length) return [];
-
-  const exams = await prisma.exam.findMany({
-    where: { id: { in: [...new Set(attempts.map((attempt) => attempt.exam_id))] } },
-    include: { certification: true }
-  });
-  const examsById = new Map(exams.map((exam) => [exam.id, exam]));
-
-  return attempts.flatMap((attempt) => {
-    const exam = examsById.get(attempt.exam_id);
-    if (!exam) return [];
-    return [{
-      id: attempt.id,
-      examId: attempt.exam_id,
-      examTitle: exam.title,
-      certificationCode: exam.certification.code,
-      certificationName: exam.certification.name,
-      mode: attempt.mode,
-      completedAt: attempt.completed_at,
-      durationSeconds: attempt.duration_seconds,
-      totalQuestions: attempt.total_questions,
-      correctAnswers: attempt.correct_answers,
-      scorePercent: attempt.score_percent
-    }];
-  });
-}
+interface Row { id:number; certification_id:number; source_id:number|null; mode:"practice"|"exam"; completed_at:string; duration_seconds:number; total_questions:number; correct_answers:number; score_percent:number; }
+export async function getAttemptHistory(): Promise<AttemptHistoryItem[]> { await ensureProgressDatabase(); const rows=await progress.$queryRaw<Row[]>`SELECT "id","certification_id","source_id","mode","completed_at","duration_seconds","total_questions","correct_answers","score_percent" FROM "Attempts" WHERE "status"='completed' ORDER BY "completed_at" DESC`; const certs=new Map((await prisma.certification.findMany()).map(x=>[x.id,x])); const sources=new Map((await prisma.source.findMany()).map(x=>[x.id,x])); return rows.flatMap(row=>{const cert=certs.get(row.certification_id);return cert?[{id:row.id,examTitle:row.source_id===null?"Question bank":sources.get(row.source_id)?.name??"Source removed",certificationCode:cert.code,certificationName:cert.name,mode:row.mode,completedAt:row.completed_at,durationSeconds:row.duration_seconds,totalQuestions:row.total_questions,correctAnswers:row.correct_answers,scorePercent:row.score_percent}]:[];}); }
