@@ -1,0 +1,13 @@
+{
+  "id": "get-started-web-iq--5-exercise",
+  "title": "Exercise - Integrate web search into an agent using Web IQ",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate web-based knowledge into your agent with Web IQ",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-web-iq/5-exercise",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:43.344Z",
+  "originalHtmlSha256": "df50154b645b508737548c96934a962ab8edb8c32410ce07c7121c984a749b6b",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

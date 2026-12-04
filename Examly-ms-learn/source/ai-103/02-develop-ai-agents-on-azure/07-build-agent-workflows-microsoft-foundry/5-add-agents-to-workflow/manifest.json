@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-workflows-microsoft-foundry--5-add-agents-to-workflow",
+  "title": "Add Agents to a Workflow",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build agent-driven workflows using Microsoft Foundry",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-workflows-microsoft-foundry/5-add-agents-to-workflow",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:46.502Z",
+  "originalHtmlSha256": "a1104354d4ca84dd5f6f25bb12991bf15b88d0ceb3c4a53a3f3bba615d3e47b7",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

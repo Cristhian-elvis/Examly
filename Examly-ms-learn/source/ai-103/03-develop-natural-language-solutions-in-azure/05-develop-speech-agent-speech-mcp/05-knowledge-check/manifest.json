@@ -1,0 +1,13 @@
+{
+  "id": "develop-speech-agent-speech-mcp--05-knowledge-check",
+  "title": "Knowledge check",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a speech agent with the Azure Speech MCP server",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-speech-agent-speech-mcp/05-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:57.141Z",
+  "originalHtmlSha256": "9afd0efc8fbbdc2a755ab9ee1167a8bc47464faf57874bead9a003bd94c1dbf0",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

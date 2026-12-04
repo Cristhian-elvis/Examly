@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-workflows-microsoft-foundry--3-identify-workflow-patterns",
+  "title": "Identify Workflow Patterns",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build agent-driven workflows using Microsoft Foundry",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-workflows-microsoft-foundry/3-identify-workflow-patterns",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:46.173Z",
+  "originalHtmlSha256": "32a5b4ee0c2556c5c1df5059667413d41e6fad38b082128bc8d8abf81b838240",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

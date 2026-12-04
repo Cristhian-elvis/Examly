@@ -1,0 +1,13 @@
+{
+  "id": "ai-knowldge-mining--6-knowledge-store",
+  "title": "Persist extracted information in a knowledge store",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a knowledge mining solution with Azure AI Search",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/ai-knowldge-mining/6-knowledge-store",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:09.452Z",
+  "originalHtmlSha256": "30caad67fa29b65bcff57329676cea09848837e2dc2b2f71d6a3625b2965adcb",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

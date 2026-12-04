@@ -1,0 +1,13 @@
+{
+  "id": "orchestrate-semantic-kernel-multi-agent-solution--6-use-group-chat-orchestration",
+  "title": "Use group chat orchestration",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Orchestrate a multi-agent solution using the Microsoft Agent Framework",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/orchestrate-semantic-kernel-multi-agent-solution/6-use-group-chat-orchestration",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:49.508Z",
+  "originalHtmlSha256": "15dde46e3fbfc09374dac24738f7118793ce2de84bf9266603a6004ee0c67b7b",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

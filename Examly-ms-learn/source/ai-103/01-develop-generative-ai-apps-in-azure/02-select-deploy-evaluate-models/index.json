@@ -1,0 +1,18 @@
+{
+  "id": "genai-02",
+  "title": "Select, deploy, and evaluate Microsoft Foundry models",
+  "learningPath": "Develop generative AI apps in Azure",
+  "moduleUrl": "https://learn.microsoft.com/en-us/training/modules/model-catalog-evaluate/",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "units": [
+    { "order": 1, "title": "Introduction", "directory": "01-introduction", "status": "captured" },
+    { "order": 2, "title": "Explore the model catalog", "directory": "02-explore-the-model-catalog", "status": "captured" },
+    { "order": 3, "title": "Select models using benchmarks", "directory": "03-select-models-using-benchmarks", "status": "captured" },
+    { "order": 4, "title": "Deploy models to endpoints", "directory": "04-deploy-models-to-endpoints", "status": "captured" },
+    { "order": 5, "title": "Evaluate model performance", "directory": "05-evaluate-model-performance", "status": "captured" },
+    { "order": 6, "title": "Exercise - Select, deploy, and evaluate models", "directory": "06-exercise-select-deploy-and-evaluate-models", "status": "captured" },
+    { "order": 7, "title": "Knowledge check", "directory": "07-knowledge-check", "status": "captured" },
+    { "order": 8, "title": "Summary", "directory": "08-summary", "status": "captured" }
+  ]
+}

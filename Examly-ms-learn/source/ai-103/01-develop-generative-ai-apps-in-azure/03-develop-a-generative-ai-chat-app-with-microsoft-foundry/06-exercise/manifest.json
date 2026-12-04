@@ -1,0 +1,13 @@
+{
+  "id": "foundry-sdk--06-exercise",
+  "title": "Exercise - Create a generative AI chat app",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop a generative AI chat app with Microsoft Foundry",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/06-exercise",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:32.313Z",
+  "originalHtmlSha256": "03ae081b7fab0978a3f5c4663c1f15eabbdb051fee551a205ea4dd2b3807219e",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ai-knowldge-mining--4-ai-skills",
+  "title": "Enrich extracted data with AI skills",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a knowledge mining solution with Azure AI Search",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/ai-knowldge-mining/4-ai-skills",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:09.087Z",
+  "originalHtmlSha256": "711999ed4fb8775c74546d4a65b1890cc84f2d03ddda85afe1c4d6a82b55b0fd",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

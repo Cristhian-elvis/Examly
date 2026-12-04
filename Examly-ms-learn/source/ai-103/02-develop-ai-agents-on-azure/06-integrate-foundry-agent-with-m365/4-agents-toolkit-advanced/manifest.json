@@ -1,0 +1,13 @@
+{
+  "id": "integrate-foundry-agent-with-m365--4-agents-toolkit-advanced",
+  "title": "Advanced - Use Microsoft 365 Agents Toolkit",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate your agent with Microsoft 365",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/integrate-foundry-agent-with-m365/4-agents-toolkit-advanced",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:44.271Z",
+  "originalHtmlSha256": "720954d3516a75aea0bbfb07721dd66fce132712773510e0f9483ae18b895960",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-workflows-microsoft-foundry--6-apply-power-fx",
+  "title": "Apply Power Fx in Workflows",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build agent-driven workflows using Microsoft Foundry",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-workflows-microsoft-foundry/6-apply-power-fx",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:46.647Z",
+  "originalHtmlSha256": "a013b2ddbfb51dfe2fe039b2da99079ca8a17d96f3dfbb2515d184676072b3b4",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "develop-speech-agent-speech-mcp--03-connect-use-speech-mcp",
+  "title": "Connect and use the Speech MCP server with an agent",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a speech agent with the Azure Speech MCP server",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-speech-agent-speech-mcp/03-connect-use-speech-mcp",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:56.861Z",
+  "originalHtmlSha256": "f490ac8dde125d027e355bfe5491d10d5bc59d4b5d031e10cdb61f2878ecdcef",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

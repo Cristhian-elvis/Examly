@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-workflows-microsoft-foundry--11-summary",
+  "title": "Summary",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build agent-driven workflows using Microsoft Foundry",
+  "unitOrder": 11,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-workflows-microsoft-foundry/11-summary",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:45.836Z",
+  "originalHtmlSha256": "704f1bb5bf385c235cdffd1cd358f148f14a6fdd06f4eac0bd9ea364c4da251b",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

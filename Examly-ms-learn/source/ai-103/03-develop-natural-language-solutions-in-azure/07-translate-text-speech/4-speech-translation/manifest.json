@@ -1,0 +1,13 @@
+{
+  "id": "translate-text-speech--4-speech-translation",
+  "title": "Translate speech",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Translate text and speech with Microsoft Foundry Tools",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/translate-text-speech/4-speech-translation",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:59.256Z",
+  "originalHtmlSha256": "1703a7285e751f74f39bf3f406d8b0e374f299116ad0c35a0d6b86f527ce9565",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

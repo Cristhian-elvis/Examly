@@ -1,0 +1,13 @@
+{
+  "id": "analyze-text-ai-language--7-extract-personal-information",
+  "title": "Extract personally identifiable information (PII)",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Analyze text with Azure Language in Foundry Tools",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-text-ai-language/7-extract-personal-information",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:52.410Z",
+  "originalHtmlSha256": "84566527749440890cc73892dfb99abc4a2f65f20edad5d58be596a040b78d10",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

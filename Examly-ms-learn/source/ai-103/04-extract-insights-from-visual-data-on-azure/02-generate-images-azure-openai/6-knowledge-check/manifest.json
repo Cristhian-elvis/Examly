@@ -1,0 +1,13 @@
+{
+  "id": "generate-images-azure-openai--6-knowledge-check",
+  "title": "Module assessment",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate images with AI",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-images-azure-openai/6-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:01.880Z",
+  "originalHtmlSha256": "ce4f2a63814c5f4a01d562f7b3d8bd47efb897920d44c3d2506f703e3a0584d0",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

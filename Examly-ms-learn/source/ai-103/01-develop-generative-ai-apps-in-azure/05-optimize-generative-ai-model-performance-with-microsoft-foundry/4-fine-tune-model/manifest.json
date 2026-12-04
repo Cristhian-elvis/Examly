@@ -1,0 +1,13 @@
+{
+  "id": "optimize-generative-ai-model-performance--4-fine-tune-model",
+  "title": "Fine-tune a model for consistent behavior",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Optimize generative AI model performance with Microsoft Foundry",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/optimize-generative-ai-model-performance/4-fine-tune-model",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:34.855Z",
+  "originalHtmlSha256": "4597c2047fb7d01266a72d60e71b87929e42842462208e492a262252050294f7",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

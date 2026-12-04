@@ -1,0 +1,1702 @@
+[
+  {
+    "prompt": "A legal research application must reason across lengthy contracts and produce nuanced summaries. Which model type is the best fit?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Large language models are suited to complex language understanding and generation tasks.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A large language model (LLM)",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "A small language model used only for simple classification",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "An embedding model used without a generative model",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "An OCR engine",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A mobile app needs to classify short support messages with low latency and limited cost. Which model choice is most appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A small language model can be appropriate for focused, lower-cost and lower-latency tasks.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The largest available model regardless of cost",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A small language model tailored to the classification task",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A vector index without a model",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A video generation model",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An insurance app must inspect damage photos and the accompanying claim description. Which model capability is required?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal models can process and reason over image and text inputs together.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A text-only embedding model",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A relational database",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A multimodal model",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "A speech synthesis model",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent must call a managed capability to retrieve information rather than implement the capability from scratch. What should the architect consider?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Foundry Tools provide managed capabilities that agents and applications can integrate as tools.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Embedding credentials in the prompt",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Removing all tool access",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A static HTML page",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "An appropriate Foundry Tool",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing team needs an application that drafts campaign copy from text instructions. Which Foundry service capability should be selected?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Generative model services are designed to create text from prompts.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A generative model deployment",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Only a keyword search index",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A private endpoint by itself",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A logging workspace by itself",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A policy assistant must cite current internal policies when answering employees. Which design best provides grounding?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Retrieval-augmented generation retrieves relevant approved content and supplies it as context to the model.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Ask the model to answer from its training data only",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use RAG with an indexed policy knowledge source",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Increase temperature for every request",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Store policies only on a developer laptop",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A support assistant must find manuals that are semantically similar to a user's wording, even when they share few keywords. Which search capability should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Vector search compares embeddings to retrieve semantically similar content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Exact string matching only",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A content filter",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Vector search",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "A model deployment quota",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An onboarding process must collect data, validate it with an API, request approval, and then send a final response. Which capability best coordinates these steps?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Agent workflows orchestrate multi-step processes, tools, and decision points.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A standalone embedding vector",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A content moderation category",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A single static prompt without tools",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "An agent workflow",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retail solution must accept a product image, a voice description, and typed questions. Which service capability is most important?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal processing supports solutions that combine multiple input modalities.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Multimodal processing",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Keyword search only",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A text-only database schema",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A quota alert only",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A knowledge base must match exact product codes while also finding conceptually related troubleshooting articles. Which retrieval strategy should you choose?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Hybrid search combines lexical matching for exact terms with vector or semantic retrieval for meaning.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Vector search with no keyword support",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Hybrid search",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A model with no document access",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Manual browsing of every document",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Before documents can support RAG, they must be made searchable and retrievable. Which actions are required?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content must be prepared, represented for retrieval, and loaded into a search index.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Chunk or prepare the source content",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Create searchable index records and vector representations when needed",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Delete all metadata from the documents",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Increase the model temperature",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel agent must remember a user's destination and dates across several turns. What should be integrated?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Conversation memory retains relevant context between turns.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A larger content safety filter",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "An image generator",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "An unaudited API key",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Conversation memory",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A procurement agent must retrieve approved vendor rules and call an ERP API to check stock. Which integrations does it need?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "The agent needs a knowledge integration for rules and a tool integration for the ERP operation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A knowledge source for vendor rules",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Unrestricted access to every enterprise API",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A tool or function for the ERP API",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "A higher temperature setting as the only change",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A regulated AI app must keep traffic off the public internet and use approved identities. Which infrastructure choices support this requirement?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Private networking and managed identities help secure communication and authentication for Azure AI applications.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Public anonymous access",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Private networking or private endpoints",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Secrets committed to source control",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Managed identities",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A global application requires low response latency and disaster resilience. What should drive its deployment design?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Deployment design should account for latency, regional availability, resiliency, capacity, and compliance needs.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The shortest resource name",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "The developer's personal location only",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Regional latency, resiliency, capacity, and compliance requirements",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "The number of images in the documentation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team needs separate endpoints and configurations for a chat model and an agent used by the same application. What should they configure?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Model deployments and agent deployments are configured independently and can be consumed by the application.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "One shared hard-coded API key in every client",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A public blob container as the only configuration",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A deployment for the selected model",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "An agent deployment or configuration for the agent",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team wants repeatable promotion of Foundry configurations from development to test and production. What should be implemented?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "CI/CD pipelines automate and standardize testing and deployment across environments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "CI/CD pipelines with version-controlled configuration",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Manual production edits only",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A shared administrator password",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "No testing before release",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A release pipeline deploys the same application to three environments. What should vary by environment?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Environment-specific settings such as endpoints, identities, quotas, and approvals should be externalized from code.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The application's source code for each environment",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Resource endpoints and deployment names",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Security controls should always be disabled in test",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Identity and approval configuration",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A production app begins receiving 429 errors during peak demand. Which actions should the team investigate?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "429 responses commonly indicate throttling, so rate limits, quotas, retry behavior, and capacity should be reviewed.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Review quota and rate-limit usage",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Implement appropriate retry and backoff behavior",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Expose the endpoint anonymously",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable all monitoring",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A seasonal commerce agent has predictable traffic spikes. Which strategy best maintains service availability?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Capacity planning and scaling based on expected demand help prevent service degradation during spikes.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Set all rate limits to zero",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Remove usage monitoring",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use one static prompt for all traffic",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Plan capacity and scaling for peak demand",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Token consumption doubled after a new agent feature was released. Which measures can reduce cost without blindly reducing quality?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Token analytics, prompt optimization, model selection, and retrieval improvements can reduce cost while preserving task quality.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Analyze token usage and optimize prompts or context",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Turn off all evaluations",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a smaller appropriate model for suitable tasks",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Grant every tool permission to every agent",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A model's answer quality gradually declines after the application's user base changes. What should be monitored?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Model performance and drift monitoring identify changes in quality as data, users, or usage patterns evolve.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Only the number of resource groups",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Model performance and drift",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Only browser versions",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "The color of the chat interface",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent begins producing responses that trigger safety policies more frequently than before. What is the best operational response?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety events should be monitored and investigated with evaluations, tracing, and corrective controls.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Ignore the events if answers remain fluent",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Delete the audit logs",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Investigate safety-event telemetry and evaluate the changed behavior",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Grant the agent more tool permissions",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Users report that a policy assistant gives plausible answers that are not supported by retrieved documents. Which quality dimension needs attention?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Grounding quality measures whether model responses are supported by the provided source context.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Image resolution",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Network cable length",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "The number of user interface themes",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Grounding quality",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A new document ingestion job is causing incomplete answers in a RAG application. What should the team check first?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Ingestion quality depends on successful extraction, chunking, metadata, and indexing of source content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Whether documents were extracted and indexed successfully",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Whether the chat UI has a new font",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Whether chunking and metadata are appropriate",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Whether temperature is set to the maximum",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Search results suddenly return far fewer documents after an index update. Which operational signal is most relevant?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Search index health monitoring helps identify index failures, stale content, and query issues.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The number of deployed web browsers",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Search index health",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "The agent's greeting text",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "The image model's aspect ratio",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A search index is healthy, but retrieved chunks rarely answer users' questions. Which metric should be evaluated?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Relevance performance assesses whether retrieved results match the user's information need.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The number of virtual networks",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "The model deployment creation date",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Retrieval relevance performance",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "The application icon size",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A web application must authenticate to Azure AI resources without storing passwords or keys. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Managed identities provide Azure-hosted workloads with an identity that can authenticate without embedded secrets.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A secret committed to a public repository",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Anonymous access",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A password in the prompt",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A managed identity",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company policy requires Foundry traffic to remain inside its virtual network. Which configuration should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Private networking, such as private endpoints, keeps service access on approved private network paths.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Private networking with private endpoints",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "A public endpoint open to all networks",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A higher token limit",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A vector dimension change",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A security review prohibits long-lived API keys for a deployed agent. Which authentication approach should be selected?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Keyless authentication using Microsoft Entra identities or managed identities avoids managing long-lived application secrets.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A shared API key stored in source code",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Keyless authentication using an Azure identity",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "An API key sent in every user prompt",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Unauthenticated access",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A reporting agent must read one knowledge store but must not delete resources or manage subscriptions. How should access be configured?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Role-based access control should grant only the permissions necessary for the agent's required operations.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Assign the Owner role",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a shared administrator account",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Assign a least-privilege RBAC role",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Disable authorization checks",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An external-facing chatbot must block prompts and outputs that violate the organization's safety policy. What should be configured?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety filters and content moderation classify and mitigate harmful or disallowed content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A larger vector index",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A longer system uptime window",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A public storage container",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Safety filters and content moderation",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A financial agent must never execute payments above a threshold without approval and must only use approved tools. Which controls should be applied?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Guardrails, approval flows, and tool-access controls limit risky autonomous behavior.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Require approval for threshold-exceeding payments",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Allow unrestricted autonomous execution",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Allow only approved payment tools",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Remove transaction logging",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Before releasing an agent that can access customer data, a team wants to discover prompt injection and data-exfiltration risks. What should it perform?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Risk detection and safety evaluation identify vulnerabilities and harmful behaviors before deployment.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Only a user-interface review",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Risk detection and safety evaluations",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Only cost forecasting",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A higher concurrency limit",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A platform team wants consistent enforcement of harmful-content policies across several generative applications. Which capability should be centralized?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Centralized content moderation and safety filters provide consistent policy enforcement across applications.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Individual user browser settings",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Prompt randomness only",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Content moderation and safety-filter configuration",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Index replication only",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team needs measurable evidence that a new prompt improved answer relevance without increasing unsafe outputs. Which approach should it use?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Evaluators and safety evaluations measure quality and safety against representative test data.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Rely only on a single developer's opinion",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Turn off telemetry before testing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Run relevance evaluators on a representative dataset",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Run safety evaluations on the same release",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A compliance team asks why an agent recommended a specific action. What capability best helps communicate the basis for that result?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Explanation tooling can expose supporting context, evaluation signals, and decision information for review.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Responsible AI explanation tooling",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Removing all citations",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Increasing the model temperature",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Deleting conversation records",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent incorrectly changed an account record. Investigators need the sequence of model calls, tool calls, and inputs. What should be available?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Trace logging captures the execution path needed for troubleshooting and auditing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Only a final success message",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Trace logging for the agent execution",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "An unversioned prompt without logs",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A larger embedding dimension",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A healthcare assistant must show which approved source document supported each response. What should be retained?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Provenance metadata records the origin of retrieved content and supports traceability.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Only the final answer text",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A random document identifier",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Provenance metadata for retrieved content",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "The user's screen resolution",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent can generate vendor contracts, but contracts must be reviewed before they are sent externally. What should the workflow include?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Approval workflows introduce human review for consequential actions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Automatic sending with no review",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A higher rate limit",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A public anonymous endpoint",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A human approval workflow before sending",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team is deciding between a fully autonomous agent and one that pauses for human confirmation on sensitive actions. Which requirement favors the latter?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Oversight modes are appropriate when actions have significant risk or require accountability.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Sensitive actions require human oversight",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "The agent needs a shorter greeting",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "The index contains only PDFs",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "The UI supports dark mode",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A service-desk agent should reset passwords but must not change payroll data. Which design enforces this boundary?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Constraints and scoped tool permissions restrict the agent to permitted operations.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Give the agent full HR database access",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Constrain the agent and grant only the password-reset tool",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Place payroll credentials in the system prompt",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable tool authorization",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent uses three tools: search knowledge, create a support ticket, and issue refunds. Which principle should govern tool access?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Least privilege limits each agent to the tools and operations required for its intended role.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Grant every agent every tool",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Hide tools from logging",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Grant least-privilege access based on the agent's role",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use one administrator credential for all agents",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A private employee assistant must answer from confidential documents, prevent public network access, and avoid stored secrets. Which design choices should be combined?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "A secure grounded design combines RAG, private networking, managed identity, and least-privilege access.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Public anonymous access to the knowledge source",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Secrets hard-coded in the application",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "RAG over an approved indexed knowledge source",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Private networking and managed identity",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A high-volume agent is expensive and frequently throttled. Which two changes should be evaluated together first?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Capacity and cost should be managed together through quota planning, rate control, token analysis, and appropriate model selection.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Quota and rate-limit capacity planning",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Removing all retry handling",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Token usage and appropriate model selection",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Disabling cost monitoring",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A release introduces a new agent prompt. The organization requires automated validation, security review, and controlled promotion to production. Which process should be used?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "CI/CD can automate deployments while evaluations and approval gates validate quality and safety before promotion.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Direct manual edits in production only",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A CI/CD pipeline with automated evaluations",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Skipping safety tests to release faster",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "An approval gate before production deployment",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "After a harmful response, an organization must determine the source documents, prompt, model deployment, and tool calls involved. Which records are necessary?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Trace logs and provenance metadata support end-to-end auditing of an agent's behavior and sources.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Execution trace logs",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Provenance metadata for retrieved content",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Only the agent's display name",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Only aggregate billing totals",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company deploys a multimodal claims agent that analyzes images and text, retrieves policy rules, and escalates high-value claims to humans. Which architecture is most appropriate?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "The solution needs a multimodal model, grounded retrieval, and an approval workflow for consequential decisions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A text-only model with no access to policy content",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Unrestricted automated approval for all claims",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A multimodal model for the image and text inputs",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "RAG over indexed policy documents and an approval step",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team must make a new model deployment available to an application while retaining the ability to roll back if quality degrades. Which approach is best?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Versioned deployments and controlled rollout through a release pipeline support validation and rollback when a new deployment underperforms.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a versioned deployment with staged rollout and rollback controls",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Replace the production deployment manually with no validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable telemetry before deployment",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Reuse an untracked endpoint name for every release",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent produces correct answers but users experience intermittent slow responses. Which telemetry should the operations team analyze?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Latency breakdowns and traces reveal whether slowdowns occur in model inference, retrieval, tools, or other workflow steps.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Plan and manage an Azure AI solution"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Only the color of the application theme",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "End-to-end traces and latency breakdowns",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Only the number of documents in a folder",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Latency from retrieval and tool calls",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "develop-ai-agent-with-semantic-kernel--3-create-azure-ai-agent",
+  "title": "Create an Azure AI agent with Microsoft Agent Framework",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Develop an AI agent with Microsoft Agent Framework",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-ai-agent-with-semantic-kernel/3-create-azure-ai-agent",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:47.667Z",
+  "originalHtmlSha256": "ad41cbeff588de6483c9ca4f4d0190e911f8cb581d05f642d91972b5263e3095",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

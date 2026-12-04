@@ -1,0 +1,13 @@
+{
+  "id": "create-speech-enabled-apps--4-text-to-speech",
+  "title": "Use the Text to Speech API",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Create speech-enabled apps with Azure Speech in Microsoft Foundry Tools",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/create-speech-enabled-apps/4-text-to-speech",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:55.409Z",
+  "originalHtmlSha256": "88d641320bbbeae1e052aaf82fd7315224b87a00b0c04320de72610cb94ed4eb",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

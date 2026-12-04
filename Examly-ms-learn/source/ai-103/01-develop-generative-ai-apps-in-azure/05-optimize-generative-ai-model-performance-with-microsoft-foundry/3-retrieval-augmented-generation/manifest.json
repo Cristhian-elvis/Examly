@@ -1,0 +1,13 @@
+{
+  "id": "optimize-generative-ai-model-performance--3-retrieval-augmented-generation",
+  "title": "Ground your model with Retrieval Augmented Generation",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Optimize generative AI model performance with Microsoft Foundry",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/optimize-generative-ai-model-performance/3-retrieval-augmented-generation",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:34.704Z",
+  "originalHtmlSha256": "8aa782bac7018a45a9b933a97ef291bc9abd94708c951db49ae1b2e9bef63bfa",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

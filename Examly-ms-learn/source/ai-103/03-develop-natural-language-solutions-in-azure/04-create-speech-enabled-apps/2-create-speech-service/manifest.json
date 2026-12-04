@@ -1,0 +1,13 @@
+{
+  "id": "create-speech-enabled-apps--2-create-speech-service",
+  "title": "Azure Speech in Foundry Tools",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Create speech-enabled apps with Azure Speech in Microsoft Foundry Tools",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/create-speech-enabled-apps/2-create-speech-service",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:55.080Z",
+  "originalHtmlSha256": "09911123a7bafc16ca568ca3073a1b4e5342b1c9d55226d950c11dee6cb8e313",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

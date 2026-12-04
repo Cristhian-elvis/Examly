@@ -1,0 +1,15 @@
+{
+  "id": "ai-103-topic-01",
+  "title": "Develop generative AI apps in Azure",
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "modules": [
+    { "order": 1, "title": "Plan and prepare to develop AI solutions on Azure", "directory": "01-plan-and-prepare" },
+    { "order": 2, "title": "Select, deploy, and evaluate Microsoft Foundry models", "directory": "02-select-deploy-evaluate-models" },
+    { "order": 3, "title": "Develop a generative AI chat app with Microsoft Foundry", "directory": "03-develop-a-generative-ai-chat-app-with-microsoft-foundry" },
+    { "order": 4, "title": "Develop generative AI apps that use tools", "directory": "04-develop-generative-ai-apps-that-use-tools" },
+    { "order": 5, "title": "Optimize generative AI model performance with Microsoft Foundry", "directory": "05-optimize-generative-ai-model-performance-with-microsoft-foundry" },
+    { "order": 6, "title": "Implement a responsible generative AI solution in Microsoft Foundry", "directory": "06-implement-a-responsible-generative-ai-solution-in-microsoft-foundry" }
+  ]
+}

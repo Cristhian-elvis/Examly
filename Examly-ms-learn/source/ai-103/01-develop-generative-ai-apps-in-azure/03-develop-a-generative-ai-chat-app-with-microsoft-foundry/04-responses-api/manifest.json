@@ -1,0 +1,13 @@
+{
+  "id": "foundry-sdk--04-responses-api",
+  "title": "Generate responses with the Responses API",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop a generative AI chat app with Microsoft Foundry",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/04-responses-api",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:31.955Z",
+  "originalHtmlSha256": "5de8f9c0dead58365cf47abca393d1c840677da1399e201f9d5230a7b306bc55",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

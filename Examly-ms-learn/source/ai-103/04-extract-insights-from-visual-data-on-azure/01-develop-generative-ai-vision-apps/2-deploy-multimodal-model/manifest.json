@@ -1,0 +1,13 @@
+{
+  "id": "develop-generative-ai-vision-apps--2-deploy-multimodal-model",
+  "title": "Use a vision-capable model in the Microsoft Foundry portal",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Develop a vision-enabled generative AI application",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-generative-ai-vision-apps/2-deploy-multimodal-model",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:59.990Z",
+  "originalHtmlSha256": "92e4a2226ce06b581d4d9c715676d076796b031fea2c1898f5e8a8d5a5d1840e",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

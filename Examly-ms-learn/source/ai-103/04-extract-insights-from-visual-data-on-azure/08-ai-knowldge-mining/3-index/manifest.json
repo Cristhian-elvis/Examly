@@ -1,0 +1,13 @@
+{
+  "id": "ai-knowldge-mining--3-index",
+  "title": "Extract data with an indexer",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a knowledge mining solution with Azure AI Search",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/ai-knowldge-mining/3-index",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:08.921Z",
+  "originalHtmlSha256": "5da7cd8c81a8594f84ee73954d29141eb1347e5c748c0a5930b42b127693ed37",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

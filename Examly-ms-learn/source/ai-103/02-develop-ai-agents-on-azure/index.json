@@ -1,0 +1,20 @@
+{
+  "id": "ai-103-topic-02",
+  "title": "Develop AI agents on Azure",
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/paths/develop-ai-agents-azure/",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "moduleCount": 10,
+  "modules": [
+    { "order": 1, "title": "Develop AI agents with Microsoft Foundry and Visual Studio Code", "directory": "01-develop-ai-agents-azure-vs-code" },
+    { "order": 2, "title": "Integrate custom tools into your agent", "directory": "02-build-agent-with-custom-tools" },
+    { "order": 3, "title": "Integrate MCP Tools with Azure AI Agents", "directory": "03-connect-agent-to-mcp-tools" },
+    { "order": 4, "title": "Build knowledge-enhanced AI agents with Foundry IQ", "directory": "04-introduction-foundry-iq" },
+    { "order": 5, "title": "Integrate web-based knowledge into your agent with Web IQ", "directory": "05-get-started-web-iq" },
+    { "order": 6, "title": "Integrate your agent with Microsoft 365", "directory": "06-integrate-foundry-agent-with-m365" },
+    { "order": 7, "title": "Build agent-driven workflows using Microsoft Foundry", "directory": "07-build-agent-workflows-microsoft-foundry" },
+    { "order": 8, "title": "Develop an AI agent with Microsoft Agent Framework", "directory": "08-develop-ai-agent-with-semantic-kernel" },
+    { "order": 9, "title": "Orchestrate a multi-agent solution using the Microsoft Agent Framework", "directory": "09-orchestrate-semantic-kernel-multi-agent-solution" },
+    { "order": 10, "title": "Discover Microsoft Foundry agents with A2A", "directory": "10-discover-agents-with-a2a" }
+  ]
+}

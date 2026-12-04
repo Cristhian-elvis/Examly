@@ -1,0 +1,13 @@
+{
+  "id": "develop-voice-live-agent--2-voice-live-api",
+  "title": "Explore the Azure Voice Live API",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop an Azure Speech Voice Live Agent in Microsoft Foundry",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-voice-live-agent/2-voice-live-api",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:57.601Z",
+  "originalHtmlSha256": "a5fc19998def72bccb32d54d73af126c8b63dbe66fb638fc201ea87386ffb51d",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

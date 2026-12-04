@@ -1,0 +1,13 @@
+{
+  "id": "develop-voice-live-agent--3b-voice-live-agent",
+  "title": "Create a Voice Live agent",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop an Azure Speech Voice Live Agent in Microsoft Foundry",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-voice-live-agent/3b-voice-live-agent",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:57.980Z",
+  "originalHtmlSha256": "2e2116d916bdc7ee5f16093ee2578ee3e1a4c0e8acddc8c737cc0457e1120079",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

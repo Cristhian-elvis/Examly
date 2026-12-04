@@ -1,0 +1,13 @@
+{
+  "id": "foundry-sdk--02-chat-playground",
+  "title": "Explore with the model playground",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop a generative AI chat app with Microsoft Foundry",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/02-chat-playground",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:31.622Z",
+  "originalHtmlSha256": "84f1b7e260f301d0bcec926b287d3f75c5f8b6a7014cb3d93c982387a6cd0216",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

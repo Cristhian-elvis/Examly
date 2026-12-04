@@ -1,0 +1,17 @@
+# Summary
+
+In this module, you learned how to generate videos using Sora 2 in Microsoft Foundry.
+
+You explored how to:
+
+- Deploy a Sora 2 video generation model in Microsoft Foundry
+
+- Write effective prompts that describe camera framing, subject details, action, and lighting
+
+- Use the Video playground to test video generation with different settings
+
+- Generate videos from reference images and remix existing videos
+
+- Build a Python application that creates videos programmatically using the OpenAI SDK
+
+With Sora 2, you can create realistic and imaginative video content from text prompts, transform images into videos, and make targeted adjustments to existing videos. The asynchronous API patternâsubmit a job, poll for status, download the resultâenables you to integrate video generation into your applications.

@@ -1,0 +1,13 @@
+{
+  "id": "use-generative-ai-tools--03-code-interpreter",
+  "title": "Use the code_interpreter tool",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop generative AI apps that use tools",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/use-generative-ai-tools/03-code-interpreter",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:33.249Z",
+  "originalHtmlSha256": "e442100beff8b4fabd33044facb9922a8a61152394e70c96d758e93b2bfda5e5",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

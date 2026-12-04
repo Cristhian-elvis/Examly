@@ -1,0 +1,13 @@
+{
+  "id": "foundry-sdk--03-microsoft-foundry-sdk",
+  "title": "Choose an endpoint and SDK",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop a generative AI chat app with Microsoft Foundry",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/03-microsoft-foundry-sdk",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:31.754Z",
+  "originalHtmlSha256": "a9ef1d1301caf7cc2f37569cf298a9a29216124ef019e813dcfa9b965188fb0b",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

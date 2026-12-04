@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-with-custom-tools--2-why-use-custom-tools",
+  "title": "Why use custom tools",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate custom tools into your agent",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-with-custom-tools/2-why-use-custom-tools",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:39.314Z",
+  "originalHtmlSha256": "4a7b8b57631484e8bcd48e8dd9c9f647629e1193ecd7fcf449c54948ca1e06ee",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "generate-images-azure-openai--3-dall-e-in-openai-studio",
+  "title": "Explore image-generation models in Microsoft Foundry portal",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate images with AI",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-images-azure-openai/3-dall-e-in-openai-studio",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:01.289Z",
+  "originalHtmlSha256": "2d954c26f997750df5b8444de0fcb6a683888d924139494b12d7e3eb82fb5759",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

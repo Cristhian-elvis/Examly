@@ -1,0 +1,13 @@
+{
+  "id": "ai-knowldge-mining--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a knowledge mining solution with Azure AI Search",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/ai-knowldge-mining/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:08.570Z",
+  "originalHtmlSha256": "4eb5fe1e40ff5a68dd3f8adacf14516f1e9cef838338ec074f3ec463d0ebd5a0",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

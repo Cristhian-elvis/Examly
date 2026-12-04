@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai--04-use-api",
+  "title": "Use the Content Understanding API",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a multimodal analysis solution with Azure Content Understanding",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai/04-use-api",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:04.922Z",
+  "originalHtmlSha256": "d8a32ecdacde27a92bf4723f8dfaad0158d7532c8d66b4ef9d94c67b8d6e889c",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

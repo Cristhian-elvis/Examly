@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai-api--07-summary",
+  "title": "Summary",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create an Azure Content Understanding client application",
+  "unitOrder": 7,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai-api/07-summary",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:07.101Z",
+  "originalHtmlSha256": "aa40e241067b807a657ca5f613d6d01c068f843f0a46302c6d3b8805a65990a0",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

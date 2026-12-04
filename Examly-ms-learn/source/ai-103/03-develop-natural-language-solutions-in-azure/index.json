@@ -1,0 +1,17 @@
+{
+  "id": "ai-103-topic-03",
+  "title": "Develop natural language solutions in Azure",
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "moduleCount": 7,
+  "modules": [
+    { "order": 1, "title": "Analyze text with Azure Language in Foundry Tools", "directory": "01-analyze-text-ai-language" },
+    { "order": 2, "title": "Develop a text analysis agent with the Azure Language MCP server", "directory": "02-develop-text-analysis-agent-language-mcp" },
+    { "order": 3, "title": "Develop a speech-capable generative AI application", "directory": "03-develop-generative-ai-audio-apps" },
+    { "order": 4, "title": "Create speech-enabled apps with Azure Speech in Microsoft Foundry Tools", "directory": "04-create-speech-enabled-apps" },
+    { "order": 5, "title": "Develop a speech agent with the Azure Speech MCP server", "directory": "05-develop-speech-agent-speech-mcp" },
+    { "order": 6, "title": "Develop an Azure Speech Voice Live Agent in Microsoft Foundry", "directory": "06-develop-voice-live-agent" },
+    { "order": 7, "title": "Translate text and speech with Microsoft Foundry Tools", "directory": "07-translate-text-speech" }
+  ]
+}

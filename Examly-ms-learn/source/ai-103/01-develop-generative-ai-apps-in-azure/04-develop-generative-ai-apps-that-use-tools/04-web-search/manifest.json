@@ -1,0 +1,13 @@
+{
+  "id": "use-generative-ai-tools--04-web-search",
+  "title": "Use the web_search tool",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop generative AI apps that use tools",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/use-generative-ai-tools/04-web-search",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:33.466Z",
+  "originalHtmlSha256": "bcb1d0f0c410613367c7caa40f5c764fcbf5b1cc0f6337b65189ae1f4906aa24",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

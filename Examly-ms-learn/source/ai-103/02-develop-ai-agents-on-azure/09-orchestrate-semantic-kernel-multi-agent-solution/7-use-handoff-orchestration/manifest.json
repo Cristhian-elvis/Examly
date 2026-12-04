@@ -1,0 +1,13 @@
+{
+  "id": "orchestrate-semantic-kernel-multi-agent-solution--7-use-handoff-orchestration",
+  "title": "Use handoff orchestration",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Orchestrate a multi-agent solution using the Microsoft Agent Framework",
+  "unitOrder": 7,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/orchestrate-semantic-kernel-multi-agent-solution/7-use-handoff-orchestration",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:49.657Z",
+  "originalHtmlSha256": "af3efdf6afa5159e6f702767d2c3305cf8f969595b1d396aeacf6de40c5e9164",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

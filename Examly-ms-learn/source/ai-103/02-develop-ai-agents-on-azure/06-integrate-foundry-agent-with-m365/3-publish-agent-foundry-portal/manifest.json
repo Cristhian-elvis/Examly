@@ -1,0 +1,13 @@
+{
+  "id": "integrate-foundry-agent-with-m365--3-publish-agent-foundry-portal",
+  "title": "Publish an agent from Foundry portal to Teams",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate your agent with Microsoft 365",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/integrate-foundry-agent-with-m365/3-publish-agent-foundry-portal",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:44.123Z",
+  "originalHtmlSha256": "05efb70f8c0007ece19e9bb7d57f56038e203b57cb1d4fd13ecd4f55d97c5c78",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

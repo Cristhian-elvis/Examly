@@ -1,0 +1,13 @@
+{
+  "id": "develop-ai-agent-with-semantic-kernel--4-add-plugins-to-agent",
+  "title": "Add tools to Azure AI agent",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Develop an AI agent with Microsoft Agent Framework",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-ai-agent-with-semantic-kernel/4-add-plugins-to-agent",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:47.818Z",
+  "originalHtmlSha256": "395c1fc209bfbbcab77035d57f3194c1b5ca8438e775a045c4e74c0dc68e7899",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ai-knowldge-mining--5-search-index",
+  "title": "Search an index",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a knowledge mining solution with Azure AI Search",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/ai-knowldge-mining/5-search-index",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:09.286Z",
+  "originalHtmlSha256": "32928cab90b3785ae0751d145e5512e9be367d584ddad099aed88f4fb4ddfa1c",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

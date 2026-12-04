@@ -1,0 +1,1702 @@
+[
+  {
+    "prompt": "A support team needs a list of people, companies, and locations mentioned in customer emails. What should the solution extract?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Entity extraction identifies people, organizations, and locations.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Named entities",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An executive wants a short briefing from a long incident report. What capability should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Summarization condenses source text into key information.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Text summarization",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A compliance workflow needs reliable fields from unstructured claims. What should the model produce?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Structured output supports downstream automation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Structured JSON output",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A product team wants to group feedback by recurring subject. What should it extract?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Topic extraction identifies recurring themes in text.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Topics",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retailer needs to classify reviews as positive, neutral, or negative. What should it detect?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Sentiment analysis assesses positive or negative opinion.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Sentiment",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A support manager needs to identify whether a message is angry, formal, or urgent. What should be analyzed?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Tone analysis characterizes the style and emotional quality of text.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Tone",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A public chatbot must identify unsafe user messages before responding. What should it configure?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety detection helps identify harmful or disallowed content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Safety issue detection",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A legal assistant must prevent confidential identifiers from appearing in generated summaries. What should it detect?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Sensitive-content detection supports data protection.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Sensitive content",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A global help desk must translate incoming messages and preserve the original meaning. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Both support text translation workflows.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Azure Translator or an LLM-powered translation flow",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A compliance team needs summaries that emphasize regulatory obligations. What should be customized?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Domain-specific prompting and output design improve task relevance.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "The model output for the compliance domain",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A call-center agent must transcribe callers before reasoning over their request. What workflow is required?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Speech-to-text converts spoken input to usable text.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Speech to text followed by agent processing",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A virtual assistant must read its answer aloud to a caller. What capability should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-speech converts agent output into audio.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Text to speech",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A voice assistant must recognize company-specific product names accurately. What should be considered?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Custom speech models improve recognition for domain vocabulary.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A custom speech model",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A meeting assistant must answer questions from recorded audio. What capability is needed?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Audio-aware reasoning allows understanding of spoken content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Multimodal reasoning from audio input",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A traveler speaks Spanish and needs a spoken answer in Japanese. What workflow is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Speech translation converts spoken content across languages.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Speech translation to the target language",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document-processing app needs entities and a structured order record. Which outputs should it request?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Both outputs can be produced for downstream use.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Entities",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Structured JSON",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A customer message says \"The delivery was late again.\" What analysis best measures customer satisfaction?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Sentiment identifies the opinion expressed in the message.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Sentiment detection",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A message says \"I am furious that my account is locked.\" What additional signal is useful beyond sentiment?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Tone can identify anger and urgency in the message.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Tone detection",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company must translate product descriptions for several markets at scale. Which service is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Azure Translator supports automated text translation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Azure Translator",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A healthcare summarizer must consistently include medications, dosage, and follow-up actions. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Schemas and prompts tailor output to a domain task.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A domain-specific output schema and prompt",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A solution must extract a summary, entities, and topics from support tickets. What design is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Generative prompting can produce multiple text-analysis outputs.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A generative text-analysis workflow with defined outputs",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A moderation workflow must flag messages containing personal data and harmful language. Which checks are needed?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Both risks must be detected separately.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Safety detection",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Sensitive-content detection",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A translation app must preserve technical terms defined by the business. What should be added?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Domain context helps preserve required terminology.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Domain-specific translation guidance",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A user uploads an audio complaint and expects the agent to resolve it. What should the agent do first?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Transcription creates text the agent can process.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Transcribe the audio into text",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A support agent should answer by voice after retrieving policy information. Which capabilities must be combined?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Voice interaction needs both input transcription and spoken output.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Speech to text",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Text to speech",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company needs a concise risk summary from thousands of customer comments. What should it generate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Summarization turns long text collections into concise insight.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Summaries of the comments",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A workflow needs machine-readable values for invoice status, reason, and confidence. What output should it request?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "JSON is suitable for machine-readable downstream processing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Structured JSON",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A social-media monitor must identify discussion themes without predefined labels. What should it extract?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Topic extraction finds common themes in a corpus.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Topics",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A financial assistant must recognize account identifiers before sending text to a model. What should it do?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Sensitive-content detection supports safe handling.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Detect sensitive content and apply protection",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A customer email is polite but clearly dissatisfied. Which analyses provide the best interpretation?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Sentiment and tone capture different aspects of the message.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Tone",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Sentiment",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company needs translations generated through tools available in Foundry. Which option is valid?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Translator can be used through Foundry Tools.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Azure Translator in Foundry Tools",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A legal team needs a summary that cites only facts in a supplied document. What should the prompt require?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Grounding reduces unsupported claims.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A grounded summary based on the supplied content",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A voice bot transcribes \"contoso\" incorrectly. What improvement is most appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Custom models improve recognition for specialized terms.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a custom speech model with domain vocabulary",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A multilingual call center must translate a caller speech stream before an agent responds. What should it implement?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Speech translation handles spoken language conversion.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Speech translation",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team wants an agent to classify whether callers intend to cancel, purchase, or seek help. What should it extract from transcribed text?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text analysis can identify the purpose or topic of a message.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Intent or topic classification",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing app must generate a summary in a fixed JSON contract. What should it enforce?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A schema constrains the generated JSON shape.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A structured-output schema",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company needs to find all mentions of competitor brands in reviews. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Entities identify organizations and brands in text.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Named entity extraction",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A safety review needs to distinguish profanity from disclosure of a credit card number. What should it use?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "The two controls identify different categories of risk.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Sensitive-content detection",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Safety detection",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team must make an agent accessible to users who cannot type. What modality should be added?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Speech-to-text and text-to-speech enable voice interaction.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Speech input and speech output",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A call transcript is in French but the policy knowledge base is in English. What should occur before retrieval?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Translation enables compatible retrieval and reasoning.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Translate the transcript into the retrieval language",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A text-analysis solution produces unreliable field names. What should be improved?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Clear contracts improve consistency of generated fields.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The output schema and prompt instructions",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A manager needs a dashboard of recurring employee concerns from free-form survey responses. What should be extracted?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Topics show themes and sentiment shows attitude.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Topics and sentiment",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A speech app needs natural audio responses in a selected voice. What should it configure?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Speech synthesis produces spoken responses.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Text-to-speech synthesis with the desired voice",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company must redact personal data before sending text to an external model. What should precede the model call?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Detection enables protection before processing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Sensitive-content detection and redaction",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A support assistant should provide a short neutral recap of a hostile email. What capability is primary?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Summarization can create a concise neutral recap.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Summarization",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A system must identify whether feedback concerns billing, delivery, or product quality. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Topics categorize recurring subjects in text.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Topic extraction",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent receives an audio recording and a photo of a damaged item. What capability enables joint reasoning?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal reasoning combines different input types.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Multimodal reasoning",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A global assistant must understand spoken German and respond aloud in English. Which workflow is needed?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The workflow transcribes, translates, and synthesizes speech.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Speech to text, translation, and text to speech",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A compliance reviewer needs a structured list of obligations extracted from contracts. What should the solution generate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Structured domain output supports compliance workflows.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Domain-specific structured JSON",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team wants to assess whether a chatbot reply is respectful and non-hostile. What should it evaluate?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Tone and safety help assess appropriate language.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement text analysis solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only image generation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable content analysis",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a random response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Tone and safety signals",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  }
+]

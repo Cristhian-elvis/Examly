@@ -1,0 +1,13 @@
+{
+  "id": "generate-video-with-foundry--2-deploy-video-model",
+  "title": "Deploy a video generating model",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate videos with Microsoft Foundry",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-video-with-foundry/2-deploy-video-model",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:02.386Z",
+  "originalHtmlSha256": "540c2854b910a75da3de249f04343c1519468417867307c9b66435771c04e417",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

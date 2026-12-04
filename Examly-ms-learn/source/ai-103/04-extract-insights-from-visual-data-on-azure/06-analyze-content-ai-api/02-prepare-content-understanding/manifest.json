@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai-api--02-prepare-content-understanding",
+  "title": "Prepare to use the AI Content Understanding API",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create an Azure Content Understanding client application",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai-api/02-prepare-content-understanding",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:06.110Z",
+  "originalHtmlSha256": "d56aef0a041766370af3c11908a1f55680a4f430ea2dd64cc19348ece43bb342",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "develop-text-analysis-agent-language-mcp--03-connect-use-language-mcp",
+  "title": "Connect and use the Language MCP server with an agent",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a text analysis agent with the Azure Language MCP server",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-text-analysis-agent-language-mcp/03-connect-use-language-mcp",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:53.261Z",
+  "originalHtmlSha256": "abf28767e9a11a29020fe5c0e0beb30220f61288c057aeae0038f4dd13bcdb48",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

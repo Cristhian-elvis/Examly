@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-workflows-microsoft-foundry--8-use-workflows-in-code",
+  "title": "Use workflows in code",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build agent-driven workflows using Microsoft Foundry",
+  "unitOrder": 8,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-workflows-microsoft-foundry/8-use-workflows-in-code",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:46.920Z",
+  "originalHtmlSha256": "58c1f0a4484ad20a374b5177aac73845e665a76d4981fa4a10a152c43e82cbdc",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

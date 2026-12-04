@@ -1,0 +1,13 @@
+{
+  "id": "generate-images-azure-openai--2-what-is-dall-e",
+  "title": "What are image-generation models?",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate images with AI",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-images-azure-openai/2-what-is-dall-e",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:01.101Z",
+  "originalHtmlSha256": "c937d96951f731de87c4c6f7d2c1dca002598c91dc6a96fa72d0871286a5997c",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

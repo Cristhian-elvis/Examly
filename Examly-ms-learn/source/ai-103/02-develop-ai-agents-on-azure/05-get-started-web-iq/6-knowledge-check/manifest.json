@@ -1,0 +1,13 @@
+{
+  "id": "get-started-web-iq--6-knowledge-check",
+  "title": "Knowledge check",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate web-based knowledge into your agent with Web IQ",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-web-iq/6-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:43.504Z",
+  "originalHtmlSha256": "da8b59532c3d9b098587e0af9900c75cbf99888353b95428936d3bbc35237937",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

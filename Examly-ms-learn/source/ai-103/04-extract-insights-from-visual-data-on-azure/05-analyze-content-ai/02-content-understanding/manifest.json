@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai--02-content-understanding",
+  "title": "What is Azure Content Understanding?",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a multimodal analysis solution with Azure Content Understanding",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai/02-content-understanding",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:04.456Z",
+  "originalHtmlSha256": "edebf538c8f490fa8881e9ab6b1c6d46451133b68af2f0982425daa0c3d513bb",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

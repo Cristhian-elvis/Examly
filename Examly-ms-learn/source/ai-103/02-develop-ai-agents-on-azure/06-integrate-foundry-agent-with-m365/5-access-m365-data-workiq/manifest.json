@@ -1,0 +1,13 @@
+{
+  "id": "integrate-foundry-agent-with-m365--5-access-m365-data-workiq",
+  "title": "Access Microsoft 365 data with Work IQ",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate your agent with Microsoft 365",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/integrate-foundry-agent-with-m365/5-access-m365-data-workiq",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:44.476Z",
+  "originalHtmlSha256": "d7fc31ac485b9985016ccfbb9d90b534c12430f9211f3b8358cbf61e5126c7f5",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

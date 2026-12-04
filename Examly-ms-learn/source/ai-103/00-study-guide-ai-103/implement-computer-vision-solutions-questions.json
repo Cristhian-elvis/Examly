@@ -1,0 +1,1702 @@
+[
+  {
+    "prompt": "A retailer needs new catalog images from written descriptions. What should it implement? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-image generation creates images from prompts.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Text-to-image generation",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retailer needs new catalog images from written descriptions. What should it implement? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-image generation creates images from prompts.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Text-to-image generation",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retailer needs new catalog images from written descriptions. What should it implement? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-image generation creates images from prompts.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Text-to-image generation",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retailer needs new catalog images from written descriptions. What should it implement? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-image generation creates images from prompts.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Text-to-image generation",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retailer needs new catalog images from written descriptions. What should it implement? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-image generation creates images from prompts.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Text-to-image generation",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing team needs short promotional clips from a script and reference media. What should it implement? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-video generation produces video from prompts and references.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Text-to-video generation",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing team needs short promotional clips from a script and reference media. What should it implement? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-video generation produces video from prompts and references.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Text-to-video generation",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing team needs short promotional clips from a script and reference media. What should it implement? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-video generation produces video from prompts and references.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Text-to-video generation",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing team needs short promotional clips from a script and reference media. What should it implement? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-video generation produces video from prompts and references.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Text-to-video generation",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketing team needs short promotional clips from a script and reference media. What should it implement? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text-to-video generation produces video from prompts and references.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Text-to-video generation",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A designer must replace only the background of an existing product photo. Which workflow is appropriate? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Inpainting edits selected image regions while preserving the rest.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Mask-based inpainting",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A designer must replace only the background of an existing product photo. Which workflow is appropriate? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Inpainting edits selected image regions while preserving the rest.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Mask-based inpainting",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A designer must replace only the background of an existing product photo. Which workflow is appropriate? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Inpainting edits selected image regions while preserving the rest.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Mask-based inpainting",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A designer must replace only the background of an existing product photo. Which workflow is appropriate? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Inpainting edits selected image regions while preserving the rest.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Mask-based inpainting",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A designer must replace only the background of an existing product photo. Which workflow is appropriate? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Inpainting edits selected image regions while preserving the rest.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Mask-based inpainting",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel app must answer questions about landmarks shown in a user photo. What capability is required? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal models can ground answers in visual evidence.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Multimodal visual question answering",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel app must answer questions about landmarks shown in a user photo. What capability is required? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal models can ground answers in visual evidence.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Multimodal visual question answering",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel app must answer questions about landmarks shown in a user photo. What capability is required? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal models can ground answers in visual evidence.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Multimodal visual question answering",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel app must answer questions about landmarks shown in a user photo. What capability is required? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal models can ground answers in visual evidence.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Multimodal visual question answering",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel app must answer questions about landmarks shown in a user photo. What capability is required? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Multimodal models can ground answers in visual evidence.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Multimodal visual question answering",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An accessibility service must describe an image for a screen-reader user. What should it generate? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Alt text provides concise accessible image descriptions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Accessibility-aligned alt text",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An accessibility service must describe an image for a screen-reader user. What should it generate? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Alt text provides concise accessible image descriptions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Accessibility-aligned alt text",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An accessibility service must describe an image for a screen-reader user. What should it generate? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Alt text provides concise accessible image descriptions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Accessibility-aligned alt text",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An accessibility service must describe an image for a screen-reader user. What should it generate? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Alt text provides concise accessible image descriptions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Accessibility-aligned alt text",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An accessibility service must describe an image for a screen-reader user. What should it generate? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Alt text provides concise accessible image descriptions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Accessibility-aligned alt text",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A media archive must extract visual characteristics from uploaded images. What should it use? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding can extract visual characteristics.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Azure Content Understanding visual analysis",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A media archive must extract visual characteristics from uploaded images. What should it use? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding can extract visual characteristics.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Azure Content Understanding visual analysis",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A media archive must extract visual characteristics from uploaded images. What should it use? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding can extract visual characteristics.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Azure Content Understanding visual analysis",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A media archive must extract visual characteristics from uploaded images. What should it use? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding can extract visual characteristics.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Azure Content Understanding visual analysis",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A media archive must extract visual characteristics from uploaded images. What should it use? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding can extract visual characteristics.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Azure Content Understanding visual analysis",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A security team must identify activity in segments of surveillance video. What should it implement? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Video analysis processes and interprets video segments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A video analysis workflow",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A security team must identify activity in segments of surveillance video. What should it implement? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Video analysis processes and interprets video segments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A video analysis workflow",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A security team must identify activity in segments of surveillance video. What should it implement? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Video analysis processes and interprets video segments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A video analysis workflow",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A security team must identify activity in segments of surveillance video. What should it implement? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Video analysis processes and interprets video segments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A video analysis workflow",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A security team must identify activity in segments of surveillance video. What should it implement? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Video analysis processes and interprets video segments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A video analysis workflow",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketplace must block unsafe uploaded images. What should it configure? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety filters classify unsafe or disallowed visual content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Visual content safety filters",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketplace must block unsafe uploaded images. What should it configure? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety filters classify unsafe or disallowed visual content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Visual content safety filters",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketplace must block unsafe uploaded images. What should it configure? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety filters classify unsafe or disallowed visual content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Visual content safety filters",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketplace must block unsafe uploaded images. What should it configure? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety filters classify unsafe or disallowed visual content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Visual content safety filters",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A marketplace must block unsafe uploaded images. What should it configure? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safety filters classify unsafe or disallowed visual content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Visual content safety filters",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document agent receives screenshots containing hidden malicious instructions. What risk must it mitigate? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Embedded text can attempt to manipulate multimodal systems.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Indirect prompt injection from embedded text",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document agent receives screenshots containing hidden malicious instructions. What risk must it mitigate? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Embedded text can attempt to manipulate multimodal systems.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Indirect prompt injection from embedded text",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document agent receives screenshots containing hidden malicious instructions. What risk must it mitigate? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Embedded text can attempt to manipulate multimodal systems.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Indirect prompt injection from embedded text",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document agent receives screenshots containing hidden malicious instructions. What risk must it mitigate? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Embedded text can attempt to manipulate multimodal systems.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Indirect prompt injection from embedded text",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document agent receives screenshots containing hidden malicious instructions. What risk must it mitigate? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Embedded text can attempt to manipulate multimodal systems.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Indirect prompt injection from embedded text",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A brand team must detect prohibited symbols and enforce watermark rules. What should it apply? in a consumer mobile app",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Visual policies enforce watermark, symbol, and brand requirements.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Validate the result against the stated visual requirement",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Visual policy enforcement",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A brand team must detect prohibited symbols and enforce watermark rules. What should it apply? for an enterprise workflow",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Visual policies enforce watermark, symbol, and brand requirements.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Visual policy enforcement",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A brand team must detect prohibited symbols and enforce watermark rules. What should it apply? before publishing customer content",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Visual policies enforce watermark, symbol, and brand requirements.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Visual policy enforcement",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A brand team must detect prohibited symbols and enforce watermark rules. What should it apply? for a regulated business",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Visual policies enforce watermark, symbol, and brand requirements.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Visual policy enforcement",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A brand team must detect prohibited symbols and enforce watermark rules. What should it apply? at production scale",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Visual policies enforce watermark, symbol, and brand requirements.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement computer vision solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only keyword text search",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable visual validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Return a random text response",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Visual policy enforcement",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  }
+]

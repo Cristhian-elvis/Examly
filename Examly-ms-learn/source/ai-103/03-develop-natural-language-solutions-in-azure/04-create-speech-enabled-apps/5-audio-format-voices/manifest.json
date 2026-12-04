@@ -1,0 +1,13 @@
+{
+  "id": "create-speech-enabled-apps--5-audio-format-voices",
+  "title": "Configure audio format and voices",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Create speech-enabled apps with Azure Speech in Microsoft Foundry Tools",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/create-speech-enabled-apps/5-audio-format-voices",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:55.602Z",
+  "originalHtmlSha256": "d3cff7386c69ea8fa154f3d36181c738cbce4411a0b28bd0877169a1eee120a2",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

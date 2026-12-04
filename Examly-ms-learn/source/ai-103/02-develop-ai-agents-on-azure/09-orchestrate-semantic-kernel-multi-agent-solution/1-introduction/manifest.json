@@ -1,0 +1,13 @@
+{
+  "id": "orchestrate-semantic-kernel-multi-agent-solution--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Orchestrate a multi-agent solution using the Microsoft Agent Framework",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/orchestrate-semantic-kernel-multi-agent-solution/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:48.369Z",
+  "originalHtmlSha256": "26b475a614965305c5dc68dbcc712144660dd612cc11dfcf3fe1c1531724c55e",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

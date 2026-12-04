@@ -1,0 +1,13 @@
+{
+  "id": "model-catalog-evaluate--6-exercise",
+  "title": "Exercise - Select, deploy, and evaluate models",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Select, deploy, and evaluate Microsoft Foundry models",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/model-catalog-evaluate/6-exercise",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:31.004Z",
+  "originalHtmlSha256": "c592450bde2b34fa2837834df33a84cd77608c338c225eb62aee34937590a22a",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

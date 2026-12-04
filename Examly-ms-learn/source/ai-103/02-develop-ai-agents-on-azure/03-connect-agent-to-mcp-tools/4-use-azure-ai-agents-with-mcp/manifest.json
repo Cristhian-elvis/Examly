@@ -1,0 +1,13 @@
+{
+  "id": "connect-agent-to-mcp-tools--4-use-azure-ai-agents-with-mcp",
+  "title": "Use Azure AI agents with MCP servers",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate MCP Tools with Azure AI Agents",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/connect-agent-to-mcp-tools/4-use-azure-ai-agents-with-mcp",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:40.650Z",
+  "originalHtmlSha256": "a646f675d08e4b7041d9212de3020577047509aca159355d91f9152ec915714a",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

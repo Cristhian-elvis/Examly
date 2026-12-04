@@ -1,0 +1,13 @@
+{
+  "id": "develop-generative-ai-audio-apps--2-deploy-multimodal-model",
+  "title": "Choose a speech-capable model",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a speech-capable generative AI application",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-generative-ai-audio-apps/2-deploy-multimodal-model",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:54.010Z",
+  "originalHtmlSha256": "47c5cb9748df613ddb59e5b4948fae9109bb8bdda8a2a28fdf78da7f1f1ab22e",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

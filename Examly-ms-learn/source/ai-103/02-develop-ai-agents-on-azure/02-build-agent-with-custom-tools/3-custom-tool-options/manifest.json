@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-with-custom-tools--3-custom-tool-options",
+  "title": "Options for implementing custom tools",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate custom tools into your agent",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-with-custom-tools/3-custom-tool-options",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:39.462Z",
+  "originalHtmlSha256": "4f14e5132f1a1fa99d9b4ede49505c16fed524728d5f42e8204c45bf73cf3ec9",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

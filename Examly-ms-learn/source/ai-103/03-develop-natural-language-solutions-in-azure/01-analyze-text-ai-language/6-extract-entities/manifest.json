@@ -1,0 +1,13 @@
+{
+  "id": "analyze-text-ai-language--6-extract-entities",
+  "title": "Extract entities",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Analyze text with Azure Language in Foundry Tools",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-text-ai-language/6-extract-entities",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:52.233Z",
+  "originalHtmlSha256": "755214450ba40dd2d69db7c79d49e7f205c082bce3e4f20b0be45d2efb840bac",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

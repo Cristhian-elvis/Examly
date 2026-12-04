@@ -1,0 +1,13 @@
+{
+  "id": "develop-speech-agent-speech-mcp--04-exercise",
+  "title": "Exercise - Use Azure Speech in an agent",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a speech agent with the Azure Speech MCP server",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-speech-agent-speech-mcp/04-exercise",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:56.992Z",
+  "originalHtmlSha256": "87c3680c2f71c42b1daef457281db5c0b9cbe1ef19214b7599f1069d34b636e1",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "orchestrate-semantic-kernel-multi-agent-solution--4-use-concurrent-orchestration",
+  "title": "Use concurrent orchestration",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Orchestrate a multi-agent solution using the Microsoft Agent Framework",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/orchestrate-semantic-kernel-multi-agent-solution/4-use-concurrent-orchestration",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:49.196Z",
+  "originalHtmlSha256": "0f6d7410786db04367cd3ab662cd52a69272b4358687652921f429421e6f2654",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

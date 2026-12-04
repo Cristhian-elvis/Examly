@@ -1,0 +1,13 @@
+{
+  "id": "get-started-web-iq--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate web-based knowledge into your agent with Web IQ",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/get-started-web-iq/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:42.562Z",
+  "originalHtmlSha256": "80c9722bb49e218715d8dc2e57db1b2ca79ce17bd360a7beecbc28ccf5987ccb",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

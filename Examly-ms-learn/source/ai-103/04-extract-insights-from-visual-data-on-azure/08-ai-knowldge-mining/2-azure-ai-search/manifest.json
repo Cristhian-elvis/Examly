@@ -1,0 +1,13 @@
+{
+  "id": "ai-knowldge-mining--2-azure-ai-search",
+  "title": "What is Azure AI Search?",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a knowledge mining solution with Azure AI Search",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/ai-knowldge-mining/2-azure-ai-search",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:08.754Z",
+  "originalHtmlSha256": "17258928244f67983d9cf909374f360453f52590123cdd9e77fdfb63f763eac8",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

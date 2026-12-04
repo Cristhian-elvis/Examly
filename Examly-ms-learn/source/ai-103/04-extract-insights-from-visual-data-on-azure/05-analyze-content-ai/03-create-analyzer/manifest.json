@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai--03-create-analyzer",
+  "title": "Create a Content Understanding analyzer",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a multimodal analysis solution with Azure Content Understanding",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai/03-create-analyzer",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:04.762Z",
+  "originalHtmlSha256": "831327a8cb31412b1d3c5e4e638c3abe4fee8628fceafaa236e696da477c86f9",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

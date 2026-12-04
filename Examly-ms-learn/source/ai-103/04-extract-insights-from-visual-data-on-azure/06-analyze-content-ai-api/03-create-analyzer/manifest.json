@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai-api--03-create-analyzer",
+  "title": "Create a Content Understanding analyzer",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create an Azure Content Understanding client application",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai-api/03-create-analyzer",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:06.351Z",
+  "originalHtmlSha256": "afaf1cc7cda84947b462611a87f35437a2602710aeecddb3b7fdde6b5f5a2622",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "use-generative-ai-tools--05-file-search",
+  "title": "Use the file_search tool",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop generative AI apps that use tools",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/use-generative-ai-tools/05-file-search",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:33.635Z",
+  "originalHtmlSha256": "51c9e7299371060e9a94f989ace9cf29dec5aa9d1172b0c28064e96347a2dd2c",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "introduction-foundry-iq--2-understand-rag",
+  "title": "Understanding RAG for agents",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build knowledge-enhanced AI agents with Foundry IQ",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-foundry-iq/2-understand-rag",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:41.458Z",
+  "originalHtmlSha256": "f0fd6309e1d895d86df34fba5413815c20a0abde60acd642c825174b868bd6e2",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

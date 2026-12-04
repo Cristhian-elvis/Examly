@@ -1,0 +1,13 @@
+{
+  "id": "foundry-sdk--05-openai-api",
+  "title": "Generate responses with the ChatCompletions API",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop a generative AI chat app with Microsoft Foundry",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/05-openai-api",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:32.136Z",
+  "originalHtmlSha256": "c354e0c6c596c7537ebdaa0142ea4588781a3c777d0ef47e678cae0a9df5e7d2",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

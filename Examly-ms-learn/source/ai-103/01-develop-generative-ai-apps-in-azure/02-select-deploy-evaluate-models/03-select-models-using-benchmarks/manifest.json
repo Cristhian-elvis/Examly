@@ -1,0 +1,13 @@
+{
+  "id": "model-catalog-evaluate--3-select-models-benchmarks",
+  "title": "Select models using benchmarks",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Select, deploy, and evaluate Microsoft Foundry models",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/model-catalog-evaluate/3-select-models-benchmarks",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:30.517Z",
+  "originalHtmlSha256": "61ebf1769f15b84d8361abbef835801abd7325f04e7530f4f173e4e3b5e0a409",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

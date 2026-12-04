@@ -1,0 +1,13 @@
+{
+  "id": "generate-images-azure-openai--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate images with AI",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-images-azure-openai/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:00.907Z",
+  "originalHtmlSha256": "1556b9b505b0f0b86be6c43146ba7fafdbb3997bc824336c916d5f82cd76dac6",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

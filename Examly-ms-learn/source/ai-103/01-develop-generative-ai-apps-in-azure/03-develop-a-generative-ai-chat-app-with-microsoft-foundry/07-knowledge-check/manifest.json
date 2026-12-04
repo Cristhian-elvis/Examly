@@ -1,0 +1,13 @@
+{
+  "id": "foundry-sdk--07-knowledge-check",
+  "title": "Knowledge check",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop a generative AI chat app with Microsoft Foundry",
+  "unitOrder": 7,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/foundry-sdk/07-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:32.556Z",
+  "originalHtmlSha256": "58ffc0c6cc63da92e8ad59322013d7f70b090e271d14377c2cbdd937dda15c67",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

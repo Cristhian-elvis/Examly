@@ -1,0 +1,13 @@
+{
+  "id": "use-generative-ai-tools--06-function",
+  "title": "Use the function tool",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Develop generative AI apps that use tools",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/use-generative-ai-tools/06-function",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:33.816Z",
+  "originalHtmlSha256": "3efa9226c0bbdf39535939bf7872e68704b0c8a1f74bfbdc68857290ec6aa456",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

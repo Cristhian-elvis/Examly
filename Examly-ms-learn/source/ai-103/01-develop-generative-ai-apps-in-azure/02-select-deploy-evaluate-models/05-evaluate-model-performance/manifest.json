@@ -1,0 +1,13 @@
+{
+  "id": "model-catalog-evaluate--5-evaluate-performance",
+  "title": "Evaluate model performance",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Select, deploy, and evaluate Microsoft Foundry models",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/model-catalog-evaluate/5-evaluate-performance",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:30.800Z",
+  "originalHtmlSha256": "edb265706a496cc27356f46ea168cede194d7a235cb63915117a7c7a25508d69",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

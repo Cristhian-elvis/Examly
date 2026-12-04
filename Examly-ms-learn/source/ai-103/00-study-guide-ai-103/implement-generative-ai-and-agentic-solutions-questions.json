@@ -1,0 +1,1702 @@
+[
+  {
+    "prompt": "A developer needs a model to generate production-ready code from detailed requirements. Which model capability should be selected?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Code models are optimized for generating and understanding programming code.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A code model deployment",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "An OCR-only service",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A search index without a model",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A speech synthesis service",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A field-service app must summarize a photo and a technician note in one response. Which model should the app consume?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A multimodal model can reason over visual and text inputs together.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A text embedding model alone",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A multimodal model",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A relational database",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A content filter alone",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A help desk uses approved manuals that change weekly. Which pattern best grounds generated answers in current manuals?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "RAG retrieves current relevant documents and provides them as model context.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Fine-tune after every document change",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Increase temperature",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Implement retrieval-augmented generation (RAG)",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Remove source citations",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A loan workflow must extract facts, call a credit API, validate policy rules, and then draft a decision. What should coordinate the stages?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A tool-augmented multistep workflow coordinates model reasoning and external operations.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "One static prompt with no tools",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A vector index only",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A content filter only",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A multistep tool-augmented workflow",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A release candidate must be compared with the current app for factuality, relevance, and safety. Which activities are required?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Generative applications should be evaluated for answer quality and safety before release.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Evaluate relevance and answer quality",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Review only the interface colors",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Test for fabrications and unsafe outputs",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Disable tracing during tests",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A Python service must call a deployed Foundry model and manage the resulting responses. Which integration approach is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Foundry SDKs and connectors integrate generative workflows into applications.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Copy responses manually from a playground",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use the appropriate Foundry SDK or connector",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Store credentials in prompts",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a spreadsheet as the runtime",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An application cannot access its selected Foundry deployment after moving to production. What must be verified first?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "The application needs valid project connection settings and authorization to the intended deployment.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The Foundry project connection and deployment configuration",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "The application's identity and permissions",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "The user's monitor resolution",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "The chat greeting text",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document assistant has low retrieval relevance because each indexed chunk contains several unrelated sections. Which change is most likely to help?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Meaningful chunking improves the precision of retrieved context in a RAG application.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Increase response creativity",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Remove all metadata",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Disable retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use smaller, semantically coherent document chunks",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A workflow must use deterministic calculations for taxes and generative reasoning for customer explanations. Which design is best?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Hybrid workflows use tools or rules for deterministic work and models for language reasoning.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Combine rules or functions with an LLM workflow",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Ask the LLM to calculate without validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use only a content filter",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Remove tax calculations",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A knowledge assistant should answer only when retrieved evidence supports the answer. What should the workflow do when no relevant evidence is found?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A grounded workflow should abstain or request clarification when it lacks supporting context.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Invent a likely answer",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Return an abstention or request clarification",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Increase the token limit",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Call unrelated tools",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An organization wants an agent that handles IT requests. Which elements should be defined before implementation?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Agent design begins with a clear role, goals, conversation approach, and controlled tool schemas.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "The agent role and goals",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "The conversation-tracking approach and tool schemas",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "An unrestricted administrator account",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Random tool names",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A travel agent must remember the user's selected flights while calling a booking API. Which capabilities should it combine?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Conversation memory retains context and function calling invokes the booking system safely.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A higher image resolution",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "An unindexed PDF folder",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Conversation memory",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Function calling for the booking API",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A compliance agent must answer policy questions using the latest approved documents. Which agent integration is required?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Connecting the agent to a retrieval-backed knowledge store grounds responses in approved information.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A retrieval-backed knowledge store",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "A larger system prompt only",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A public anonymous endpoint",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A UI style sheet",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent needs to create a support ticket through an internal REST service. Which integration is most appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "An API can be exposed to the agent through a controlled tool or custom function.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A free-form prompt containing API credentials",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A custom function or API tool with a defined schema",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A search index as the ticketing API",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A content filter as the ticketing API",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A claims workflow must route image-heavy submissions to one specialist agent and payment questions to another. Which architecture supports this?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Orchestrated multi-agent solutions delegate specialized work to agents coordinated by a workflow or orchestrator.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "One agent with no routing logic",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A static text file",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "An orchestrated multi-agent solution",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "A database trigger without reasoning",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A procurement agent can draft purchase orders but must not submit orders above $10,000 without review. Which controls are appropriate?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Safeguards and approval controls constrain semi-autonomous workflows for consequential actions.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Allow automatic submission at any amount",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Delete the transaction trail",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Require approval above the threshold",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Restrict the order-submission tool",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent sometimes calls the wrong tool. Which data is most useful for diagnosing the issue?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Tracing and agent evaluations reveal the prompt, selected tool, arguments, outcome, and failure pattern.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Agent traces for tool selection and arguments",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Only the application logo",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Evaluation results and error analysis",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Only the billing contact name",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent uses a function that can modify customer records. What should the function schema include?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Schemas should define allowed parameters, validation, and expected outputs so calls are controlled and reliable.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A request for unrestricted administrator access",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Clear parameter and output definitions",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Undocumented free-form commands",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Validation constraints for inputs",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A sales agent receives requests such as 'use the latest pricing'. What agent capability prevents it from relying on stale prompt text?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Retrieval from a maintained knowledge source gives the agent access to current pricing information.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A larger context window only",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Higher temperature",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Retrieval from an updated knowledge source",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Removing the pricing tool",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A customer asks an agent to cancel an order, but the agent lacks an order number. What is the best conversation behavior?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The agent should track required information and request the missing value before executing the tool.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Cancel a random order",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Call the tool with an empty identifier",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "End the conversation without explanation",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Ask for the missing order number before calling the tool",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A medical triage workflow needs a specialist agent for symptom classification and another for appointment scheduling. What should the coordinator do?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "A coordinator routes work to agents with specialized roles and controls the handoff of necessary context.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Route tasks to agents according to their roles",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Give every agent all system permissions",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Pass only necessary context between agents",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Discard the patient request before routing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team wants an agent to use search, content understanding, and a custom function. What is the main design concern?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Each tool should have a clear purpose, limited permissions, and a reliable schema or integration contract.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Expose every tool without restrictions",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Define each tool's scope, permissions, and contract",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use tools with undocumented outputs",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Remove error handling",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A chatbot begins answering off-topic questions because its system instructions are vague. What is the best first improvement?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Clear prompts that specify role, task, constraints, and output expectations improve generation behavior.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Increase randomness",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Remove all instructions",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Strengthen the system prompt with explicit role and constraints",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Disable evaluations",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A legal summarization tool produces creative but inconsistent wording. Which parameter adjustment is most likely to help?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Lower temperature generally produces more consistent and less random generation behavior.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Increase temperature to the maximum",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Delete the source documents",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Remove the system prompt",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Lower the temperature",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A support agent must use a detailed reasoning process internally but return only a concise customer answer. Which implementation is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The workflow can use structured internal evaluation or reasoning steps while controlling the final response format.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use internal reasoning or evaluation steps and constrain the final output",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Expose all internal reasoning to every user",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Remove response formatting",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Avoid testing the answer",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent should check its draft answer against retrieved evidence before responding. Which pattern should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A self-critique or reflection loop can evaluate a draft for grounding and completeness before finalizing it.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A larger image upload",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A reflection or self-critique loop",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A disabled retrieval layer",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A random answer selector",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Operations needs to determine whether slow agent responses are caused by retrieval, the model, or an external tool. Which observability data is needed?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Distributed traces and latency breakdowns identify the duration and behavior of each workflow component.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "End-to-end traces",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Latency for retrieval, model, and tool calls",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Only the number of user accounts",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Only the interface language",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A product owner wants to explain rising generative AI costs. Which telemetry should be collected?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Token analytics and request metadata reveal usage patterns that drive model cost.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Only the browser type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Only the employee directory size",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Input and output token usage",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Model and request metadata",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team must make business eligibility decisions consistently but also generate personalized explanations. Which architecture is best?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A hybrid rules and LLM design keeps deterministic eligibility decisions separate from generative explanations.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a rules engine for eligibility and an LLM for explanations",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Let the LLM decide eligibility without rules",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use only an image model",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Remove all decision logs",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A high-value workflow needs one model to extract data and another to produce a customer-friendly explanation. Which design supports this?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Orchestration can sequence multiple models so each performs the task it is best suited for.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use an unrelated model for every step",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Orchestrate specialized models in a workflow",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Remove validation between steps",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Store all logic in a user prompt",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG app produces answers that cite irrelevant chunks. Which improvements should be evaluated?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Retrieval relevance can be improved through better chunking, metadata filters, retrieval strategy, and evaluation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Adjust chunking and metadata filtering",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Evaluate and tune the retrieval strategy",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Remove all source documents",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Maximize temperature",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A developer is using Foundry SDK code locally and receives authorization errors after deploying to Azure. What should be changed?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The deployed application should use an authorized Azure identity and the correct Foundry project configuration.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Embed the developer's credentials in source code",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Disable authentication",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use the local endpoint in production",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Configure the deployed identity and project connection",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A customer support agent should call a refund API only after verifying order status. How should its workflow be designed?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "A safe workflow validates prerequisites and constrains the API action through controlled tool calling.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Retrieve or verify order status before the refund call",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Issue refunds whenever the user asks",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Require valid tool arguments and authorization",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Hide refund actions from tracing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An autonomous inventory agent can reorder stock. The business requires a person to approve unusually large orders. Which workflow mode fits?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A semiautonomous workflow can automate normal cases while routing exceptional actions for approval.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A fully autonomous workflow without thresholds",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A semiautonomous workflow with approval gates",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A workflow with no tools",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A static report",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team sees increased tool-call failures after changing an agent's instructions. What should it do first?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Error analysis should use traces and evaluation cases to identify how instruction changes affected tool selection or arguments.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Compare traces before and after the change",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Run targeted agent evaluations",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Assume the API is always at fault",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Delete failure logs",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A workflow must classify incoming requests and then invoke a specialized agent only for finance-related requests. What pattern is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A routing or orchestration step can classify work and delegate it to a specialized agent.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "One tool with no classification",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A random agent selection",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A fixed response for every request",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A routing workflow with specialized agents",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A developer wants structured JSON from a model to pass to an order-processing service. What should the prompt and workflow enforce?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Structured outputs require an explicit schema and validation before downstream processing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "An explicit JSON schema or output contract",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Free-form prose without validation",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Validation before sending data downstream",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "A higher temperature as the only control",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team must test whether an agent follows its defined role and avoids unsupported actions. What should they create?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Representative evaluation cases can test role adherence, tool behavior, safety, and task success.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A longer welcome message",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A representative agent evaluation suite",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A public API key",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A blank knowledge base",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent's responses become unsafe only when a particular third-party tool returns untrusted text. Which mitigation is most appropriate?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Tool outputs should be treated as untrusted input and monitored with safety controls and traces.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Apply safety controls to tool output before use",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Trace the tool output and resulting agent behavior",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Trust every tool output as an instruction",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Remove all agent safeguards",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A summarization service has strict latency requirements but some requests are highly complex. Which model strategy is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A routed or hybrid model strategy can use smaller models for routine work and stronger models for complex requests.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Always use the most expensive model",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Never measure latency",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Remove the summarization task",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Route routine and complex requests to appropriate models",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A model hallucinates a shipment status even though a tracking API is available. What change should be made?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The agent should call the authoritative tracking tool rather than infer current status from language generation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Require a tool call to the authoritative tracking API",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Ask the model to be more confident",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Increase temperature",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Remove tracking from the workflow",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A product manager asks which recent change caused the agent's token usage to rise. Which observability design supports the investigation?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Versioned traces and token analytics make it possible to compare usage by prompt, model, workflow step, and release.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Keep no release history",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Capture token analytics per request and workflow step",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Collect only aggregate monthly cost",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Associate traces with prompt and deployment versions",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A multi-agent solution loops because two agents repeatedly hand off the same task. What control should the orchestrator implement?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Orchestration should define handoff conditions, termination criteria, and limits on iterations.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Unlimited retries between agents",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "No workflow state",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Explicit handoff and termination conditions",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "A higher image resolution",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent must use a policy document and a live account balance to answer a customer. Which pattern best meets the requirement?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "The agent should combine retrieval for stable policy knowledge with a function call for live transactional data.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Answer from model training data only",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a stale balance embedded in the prompt",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Retrieve relevant policy content",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Call an authorized function for the live balance",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team has three prompt variants and needs to select the one that is safest and most useful. What should they do?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Prompt variants should be evaluated against a representative test set using quality and safety metrics.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Run comparative quality and safety evaluations",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Select the longest prompt",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Select a prompt at random",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use no test dataset",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent must never disclose data returned by a confidential search tool to users without permission. What should be enforced?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Tool access and response behavior should be governed by authorization, data handling rules, and output controls.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Unrestricted tool results in every response",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Authorization for the confidential search tool",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Anonymous access to confidential data",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Policies that restrict sensitive data in responses",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A customer asks a complex question that requires several dependent tool calls. Which workflow design improves reliability?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A planned multistep workflow with intermediate validation manages dependencies between tools.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Call all tools randomly in parallel",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Ignore tool failures",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Plan steps and validate each tool result before continuing",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use one unstructured response",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A business wants an agent to recommend actions but requires a human to execute them. Which agent design should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A human-in-the-loop design allows the agent to advise while keeping execution under human control.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "An agent with unrestricted execution",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A model with no task definition",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "An unlogged external tool",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "An advisory agent with human approval for execution",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team needs to reduce hallucinations in a product-support assistant. Which changes are appropriate?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Grounded retrieval, clear instructions to abstain, and factuality evaluation reduce unsupported answers.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Ground answers in retrieved product content",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Increase creative randomness",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Evaluate factuality and allow abstention",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Remove product documents",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A deployed agent must be improved after users report poor task completion. What is the most effective process?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Operational improvement requires telemetry, error analysis, representative evaluation, and controlled iteration.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement generative AI and agentic solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Make untested prompt changes in production",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Analyze traces and task-failure patterns",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Discard user feedback",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Update and rerun representative evaluations",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "prompt": "A firm must make scanned contracts searchable. What pipeline should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "OCR and indexing make scanned content retrievable.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Ingest, OCR, and index the documents",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A media archive includes PDFs, photos, recordings, and videos. What should the retrieval pipeline support?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The objective requires documents, images, audio, and video.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Ingestion and indexing of all four content modalities",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "Users search with different wording than the source documents. Which retrieval approach is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Semantic search improves meaning-based retrieval.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Semantic search",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A product catalog needs exact SKU matches and meaning-based matches. Which approach should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Hybrid search combines lexical and semantic or vector retrieval.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Hybrid search",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A knowledge assistant must find conceptually similar troubleshooting articles. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Vector search retrieves content by embedding similarity.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Vector search",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG solution must retrieve policy clauses and exact policy identifiers. Which approaches should be combined?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Hybrid retrieval and filtering provide both meaning and precision.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Metadata filtering",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Hybrid search",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A photo repository contains text embedded in images. What should the enrichment pipeline include?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "OCR extracts text from images for indexing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "An OCR skill",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document index needs entities and key phrases in addition to raw text. What should be configured?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Built-in skills enrich extracted content before indexing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Built-in enrichment skills",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company has a proprietary classification rule unavailable as a built-in capability. What should it add?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Custom skills extend enrichment pipelines with business logic.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A custom skill",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An indexer processes invoices with page images. Which sequence is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The pipeline must derive text and map it into searchable fields.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Extract images, apply OCR, and map outputs to index fields",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team must index only newly added documents every night. What component automates extraction and index updates?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Indexers extract, enrich, and update index content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "An Azure AI Search indexer",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG application returns stale answers after source files change. What should be improved?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Updated sources must be reprocessed and indexed.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "The ingestion and indexing update process",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A pipeline must preserve document title, source URL, and access category with each chunk. What should it retain?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Metadata supports filtering, citations, and access-aware retrieval.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Metadata during ingestion",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A developer needs to connect retrieved passages directly to an agent. What integration is needed?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Agents need direct access to retrieval results.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Expose the retrieval pipeline as an agent knowledge or tool capability",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A workflow should retrieve relevant product records before a model drafts an answer. What should happen first?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Retrieval provides grounding context before generation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Invoke the retrieval pipeline",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A scanned application form contains typed text, checkboxes, and tables. Which capabilities are needed?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "OCR reads text while layout analysis identifies structure.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "OCR",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Layout analysis",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An invoice automation solution must extract supplier, total, and invoice date. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Field extraction produces structured business values.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Field extraction based on a document schema",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A report contains complex tables whose row and column relationships matter. What should be used?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Layout analysis preserves document structure and tables.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Layout analysis",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team needs a clean representation of a document for downstream RAG. Which service is suitable?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding can create grounded representations from content.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Azure Content Understanding",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent must answer questions using a clean Markdown rendering of uploaded manuals. What output should the analyzer produce?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Markdown is useful for downstream reasoning and grounding.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Markdown output",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A downstream workflow requires predictable fields rather than prose. What analyzer output should it request?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Structured output supports reliable automation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Structured output",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A business card analyzer must return name and email from an image. What should be defined first?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The analyzer schema defines information to extract.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A schema with the required fields",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A content analyzer must process documents, images, audio, and video under one development model. What should be selected?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Content Understanding is designed for multimodal content analysis.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Azure Content Understanding",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A search index needs captions generated from product images. Which enrichment strategy is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Image skills derive searchable insights from images.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use an image enrichment skill",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A legal RAG system must not mix chunks from different clients. What ingestion design is required?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Metadata filtering maintains tenant boundaries.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Store client metadata and filter retrieval by it",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A user submits a handwritten scanned form. What should be performed before field extraction?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text must be recognized before it can be extracted as fields.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "OCR",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document assistant retrieves relevant content but loses headings and table relationships. What should be improved?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Layout-aware extraction preserves structure needed for interpretation.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Layout-aware extraction",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A search solution requires both language-derived entities and custom risk labels. What should it configure?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Both built-in and custom enrichment can contribute fields.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Built-in skills",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "A custom skill",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company wants enriched data available outside search as JSON projections. What should it configure?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "A knowledge store persists enrichment projections.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A knowledge store",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An index contains text but not the OCR output of embedded images. What should the pipeline do?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "OCR output must be explicitly produced and mapped.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Run OCR on normalized images and map the output",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG answer must include the source document name and page. What should ingestion preserve?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Provenance enables source-aware answers.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Source metadata and provenance",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team wants to test whether an extraction pipeline handles a new PDF type. What should they validate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Each pipeline stage affects retrieval quality.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Extraction quality, enrichment results, and index fields",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A retail company needs to query product manuals using both exact error codes and natural-language symptoms. What should it configure?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Hybrid search supports both exact and semantic matching.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Hybrid search",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An agent should retrieve current policy content rather than rely on training data. What should be connected to it?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The retrieval pipeline provides current grounding.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "A retrieval-backed knowledge pipeline",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A pipeline must extract text from image regions before detecting named entities. What ordering is correct?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Text enrichment requires text produced by OCR.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "OCR before text enrichment",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A custom analyzer must identify fields unique to shipping manifests. What should the team create?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Custom analyzers use schemas tailored to required fields.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "A custom schema and analyzer",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A workflow receives an analyzer result but needs citations for each extracted value. What should it retain?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Grounding and confidence support review of extracted values.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Source grounding and confidence information",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A content repository includes recorded calls and training videos. What ingestion design meets the objective?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The pipeline must support non-document modalities.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Ingest and index audio and video content",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "An extraction system has accurate OCR but returns fields from the wrong section of a page. What should be added?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Layout analysis distinguishes regions and relationships.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Layout analysis",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG assistant must use extracted invoice fields and the original document text. What should the pipeline provide?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Both representations support reliable downstream reasoning.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Structured fields",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Grounded document content",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A search result page should show only selected fields rather than every indexed field. What design principle applies?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Focused result shaping reduces unnecessary data exposure.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Return only the fields required by the application",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A developer needs to make a retrieved answer traceable to its original source. What should be stored with index records?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Traceability depends on retained source information.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Source identifiers and provenance metadata",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A company must enrich documents with text, image, and layout insights before indexing. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Skillsets apply enrichment steps during indexing.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "A skillset in an enrichment pipeline",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG workflow has no useful results because content was uploaded but never made searchable. What is missing?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Uploaded files must be indexed for retrieval.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "An index and ingestion process",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A document-processing solution must convert diverse content into fields for an approval workflow. What should it use?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "Analyzers extract or generate schema-defined fields.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "A Content Understanding analyzer",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A customer wants response grounding from a semantic index and also needs live agent tool access. What should be connected?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "This makes retrieved knowledge available during agent execution.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "The retrieval pipeline to the agent workflow",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A solution must process receipts with known layouts and return merchant and total. What approach is appropriate?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "These capabilities produce structured values from documents.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Document extraction with OCR, layout, and field extraction",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A RAG ingestion flow should handle scanned PDFs. Which actions are required?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "Both are needed to make scanned material searchable.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Extract document content",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Apply OCR when text is image-based",
+        "isCorrect": true,
+        "order": 3
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A team needs analyzer results that can be consumed by a rules engine and an LLM. Which outputs should it produce?",
+    "type": "multiple_choice",
+    "difficulty": "intermediate",
+    "explanation": "JSON serves automation and Markdown serves reasoning.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Structured JSON",
+        "isCorrect": true,
+        "order": 1
+      },
+      {
+        "text": "Grounded Markdown",
+        "isCorrect": true,
+        "order": 2
+      },
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "prompt": "A pipeline retrieves documents, but the agent cannot use them during a task. What should be implemented?",
+    "type": "single_choice",
+    "difficulty": "intermediate",
+    "explanation": "The agent must receive retrieval results in its execution flow.",
+    "status": "published",
+    "topics": [
+      {
+        "name": "Implement information extraction solutions"
+      }
+    ],
+    "answers": [
+      {
+        "text": "Use only a general prompt with no retrieval",
+        "isCorrect": false,
+        "order": 1
+      },
+      {
+        "text": "Skip validation and indexing",
+        "isCorrect": false,
+        "order": 2
+      },
+      {
+        "text": "Use a service unrelated to the content type",
+        "isCorrect": false,
+        "order": 3
+      },
+      {
+        "text": "Connect retrieval as an agent tool or workflow step",
+        "isCorrect": true,
+        "order": 4
+      }
+    ]
+  }
+]

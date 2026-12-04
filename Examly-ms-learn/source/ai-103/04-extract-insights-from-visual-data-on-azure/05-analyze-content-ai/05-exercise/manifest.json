@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai--05-exercise",
+  "title": "Exercise - Extract information from multimodal content",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a multimodal analysis solution with Azure Content Understanding",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai/05-exercise",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:05.177Z",
+  "originalHtmlSha256": "30f2cfd284e9392d54be360971e1dd8dbf5c0bf6f1eccc11df70fb97af4b48ec",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ai-103-topic-04",
+  "title": "Extract insights from visual data on Azure",
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/paths/insight-visual-data/",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "moduleCount": 8,
+  "modules": [
+    { "order": 1, "title": "Develop a vision-enabled generative AI application", "directory": "01-develop-generative-ai-vision-apps" },
+    { "order": 2, "title": "Generate images with AI", "directory": "02-generate-images-azure-openai" },
+    { "order": 3, "title": "Generate videos with Microsoft Foundry", "directory": "03-generate-video-with-foundry" },
+    { "order": 4, "title": "Analyze images with Content Understanding", "directory": "04-analyze-images-with-content-understanding" },
+    { "order": 5, "title": "Create a multimodal analysis solution with Azure Content Understanding", "directory": "05-analyze-content-ai" },
+    { "order": 6, "title": "Create an Azure Content Understanding client application", "directory": "06-analyze-content-ai-api" },
+    { "order": 7, "title": "Extract data with Azure Document Intelligence", "directory": "07-extract-data-with-document-intelligence" },
+    { "order": 8, "title": "Create a knowledge mining solution with Azure AI Search", "directory": "08-ai-knowldge-mining" }
+  ]
+}

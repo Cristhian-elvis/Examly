@@ -1,0 +1,13 @@
+{
+  "id": "analyze-text-ai-language--3-detect-language",
+  "title": "Detect language",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Analyze text with Azure Language in Foundry Tools",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-text-ai-language/3-detect-language",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:51.993Z",
+  "originalHtmlSha256": "aed6f2cc576c022a11a03507f10e09d816975e5521f5c0b37d69175f014e6d96",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

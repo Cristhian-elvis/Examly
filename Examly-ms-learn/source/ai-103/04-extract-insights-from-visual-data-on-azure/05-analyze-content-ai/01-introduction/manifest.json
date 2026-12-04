@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai--01-introduction",
+  "title": "Introduction",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create a multimodal analysis solution with Azure Content Understanding",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai/01-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:04.250Z",
+  "originalHtmlSha256": "97b60d610b106bd01a2328f3dc8ba757b1d895e5e7b0bcb52559992f01d20e1b",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

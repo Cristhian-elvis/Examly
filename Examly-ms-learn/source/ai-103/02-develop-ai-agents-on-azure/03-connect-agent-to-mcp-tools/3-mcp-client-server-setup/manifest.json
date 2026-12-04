@@ -1,0 +1,13 @@
+{
+  "id": "connect-agent-to-mcp-tools--3-mcp-client-server-setup",
+  "title": "Integrate agent tools using an MCP server and client",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate MCP Tools with Azure AI Agents",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/connect-agent-to-mcp-tools/3-mcp-client-server-setup",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:40.497Z",
+  "originalHtmlSha256": "fbe4fe444ffdf8f07ac5d3ac87de23e4611b65686fe68adeffa7123755f7c392",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

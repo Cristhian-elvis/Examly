@@ -1,0 +1,13 @@
+{
+  "id": "translate-text-speech--6-knowledge-check",
+  "title": "Module assessment",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Translate text and speech with Microsoft Foundry Tools",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/translate-text-speech/6-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:59.582Z",
+  "originalHtmlSha256": "dc109f3dd39fdf5936d8e182034ae3451a00180b92ed61133463c0fe3825e6e1",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,3 @@
+# Summary
+
+This module described image generation models, and how you can use them in Microsoft Foundry to generate images based on natural language prompts. You can explore image generation models using the Images playground in Microsoft Foundry portal, and you can use REST APIs or SDKs to build applications that generate new images.

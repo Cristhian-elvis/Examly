@@ -1,0 +1,13 @@
+{
+  "id": "generate-video-with-foundry--3-generate-video-from-prompt",
+  "title": "Generate video from a prompt",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate videos with Microsoft Foundry",
+  "unitOrder": 3,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-video-with-foundry/3-generate-video-from-prompt",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:02.573Z",
+  "originalHtmlSha256": "041c64310adf863699454c213d8f620aa275f2d3e0f8fd8217ee65002c7ecc37",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

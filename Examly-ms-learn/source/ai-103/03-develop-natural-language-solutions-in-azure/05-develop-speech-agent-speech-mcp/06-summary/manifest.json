@@ -1,0 +1,13 @@
+{
+  "id": "develop-speech-agent-speech-mcp--06-summary",
+  "title": "Summary",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a speech agent with the Azure Speech MCP server",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-speech-agent-speech-mcp/06-summary",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:57.291Z",
+  "originalHtmlSha256": "922326641b2528e77fee09582e5069e2317abd4e64a73c0d3bd003b0bdd37235",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

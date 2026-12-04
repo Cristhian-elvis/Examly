@@ -1,0 +1,13 @@
+{
+  "id": "develop-text-analysis-agent-language-mcp--01-introduction",
+  "title": "Introduction",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Develop a text analysis agent with the Azure Language MCP server",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-text-analysis-agent-language-mcp/01-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:52.926Z",
+  "originalHtmlSha256": "fcd8e3c660e735b621664488201ae5e268dae6c30e6041d3ea75252ee065b40c",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

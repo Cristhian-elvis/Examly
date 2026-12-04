@@ -1,0 +1,13 @@
+{
+  "id": "introduction-foundry-iq--4-data-requirements",
+  "title": "Configure data sources for knowledge bases",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build knowledge-enhanced AI agents with Foundry IQ",
+  "unitOrder": 4,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/introduction-foundry-iq/4-data-requirements",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:41.797Z",
+  "originalHtmlSha256": "0a69ffe68101ee5f0936173ffcada27869694e2d44e988e2f1a2a9ec61bed700",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

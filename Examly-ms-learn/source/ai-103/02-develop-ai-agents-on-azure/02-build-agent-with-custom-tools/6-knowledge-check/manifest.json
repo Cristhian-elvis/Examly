@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-with-custom-tools--6-knowledge-check",
+  "title": "Module assessment",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate custom tools into your agent",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-with-custom-tools/6-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:39.892Z",
+  "originalHtmlSha256": "1b45e7abe1306fe0289cd5817fccf32ea1883fadff9a98f937171fcde03ce8d9",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

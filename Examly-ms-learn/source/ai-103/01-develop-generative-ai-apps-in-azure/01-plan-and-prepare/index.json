@@ -1,0 +1,19 @@
+{
+  "id": "genai-01",
+  "title": "Plan and prepare to develop AI solutions on Azure",
+  "learningPath": "Develop generative AI apps in Azure",
+  "moduleUrl": "https://learn.microsoft.com/en-us/training/modules/prepare-azure-ai-development/",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "units": [
+    { "order": 1, "title": "Introduction", "directory": "01-introduction", "status": "captured" },
+    { "order": 2, "title": "What is AI?", "directory": "02-what-is-ai", "status": "captured" },
+    { "order": 3, "title": "Microsoft Foundry", "directory": "03-microsoft-foundry", "status": "captured" },
+    { "order": 4, "title": "Foundry Tools", "directory": "04-foundry-tools", "status": "captured" },
+    { "order": 5, "title": "Developer tools and SDKs", "directory": "05-developer-tools-and-sdks", "status": "captured" },
+    { "order": 6, "title": "Responsible AI", "directory": "06-responsible-ai", "status": "captured" },
+    { "order": 7, "title": "Exercise - Prepare for an AI development project", "directory": "07-exercise-prepare-for-an-ai-development-project", "status": "captured" },
+    { "order": 8, "title": "Module assessment", "directory": "08-module-assessment", "status": "captured" },
+    { "order": 9, "title": "Summary", "directory": "09-summary", "status": "captured" }
+  ]
+}

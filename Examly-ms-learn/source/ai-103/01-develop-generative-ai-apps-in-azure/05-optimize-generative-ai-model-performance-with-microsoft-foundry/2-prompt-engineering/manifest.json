@@ -1,0 +1,13 @@
+{
+  "id": "optimize-generative-ai-model-performance--2-prompt-engineering",
+  "title": "Optimize model output with prompt engineering",
+  "learningPath": "Develop generative AI apps in Azure",
+  "module": "Optimize generative AI model performance with Microsoft Foundry",
+  "unitOrder": 2,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/optimize-generative-ai-model-performance/2-prompt-engineering",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:34.572Z",
+  "originalHtmlSha256": "ec21771a52dd4acf03bc8c0b44b05978f7e24543dec5ef0edbc81091b8755f67",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

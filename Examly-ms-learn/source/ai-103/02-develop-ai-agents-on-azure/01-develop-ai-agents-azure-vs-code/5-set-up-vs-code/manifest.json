@@ -1,0 +1,13 @@
+{
+  "id": "develop-ai-agents-azure-vs-code--5-set-up-vs-code",
+  "title": "Set up Visual Studio Code for agent development",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Develop AI agents with Microsoft Foundry and Visual Studio Code",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/develop-ai-agents-azure-vs-code/5-set-up-vs-code",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:38.265Z",
+  "originalHtmlSha256": "2fdb69d2695a4999988658309d95aa9fc51b588bb828ec74e22524bc8f6e12f4",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

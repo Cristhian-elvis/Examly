@@ -1,0 +1,13 @@
+{
+  "id": "analyze-images-with-content-understanding--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Analyze images with Content Understanding",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-images-with-content-understanding/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:03.321Z",
+  "originalHtmlSha256": "4f17ce3f12fdab170669af6d8eb7746187adbd663ff464b8c6368ab5e1a1bead",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

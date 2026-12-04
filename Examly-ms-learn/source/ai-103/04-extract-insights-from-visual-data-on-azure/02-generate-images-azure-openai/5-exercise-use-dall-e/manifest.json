@@ -1,0 +1,13 @@
+{
+  "id": "generate-images-azure-openai--5-exercise-use-dall-e",
+  "title": "Exercise - Generate images with AI",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Generate images with AI",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/generate-images-azure-openai/5-exercise-use-dall-e",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:01.588Z",
+  "originalHtmlSha256": "d1928fee113306be8a73b2ab1e52e4244de93b300d210f4952f224b5fbd4e1ae",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

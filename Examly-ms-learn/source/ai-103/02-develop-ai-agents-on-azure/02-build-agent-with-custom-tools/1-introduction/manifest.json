@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-with-custom-tools--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Integrate custom tools into your agent",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-with-custom-tools/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:39.153Z",
+  "originalHtmlSha256": "22b0223a30999de85640bfea7d63afcfdca90e49aba386288a36aa603e519b8b",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "orchestrate-semantic-kernel-multi-agent-solution--5-use-sequential-orchestration",
+  "title": "Use sequential orchestration",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Orchestrate a multi-agent solution using the Microsoft Agent Framework",
+  "unitOrder": 5,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/orchestrate-semantic-kernel-multi-agent-solution/5-use-sequential-orchestration",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:49.350Z",
+  "originalHtmlSha256": "9379cbe645f2b2161b38deab0a5f693806868b63b8b521784a1af61f1f3aa6df",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

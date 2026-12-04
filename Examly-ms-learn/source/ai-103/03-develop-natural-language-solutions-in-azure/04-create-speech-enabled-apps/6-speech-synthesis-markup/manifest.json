@@ -1,0 +1,13 @@
+{
+  "id": "create-speech-enabled-apps--6-speech-synthesis-markup",
+  "title": "Use Speech Synthesis Markup Language",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Create speech-enabled apps with Azure Speech in Microsoft Foundry Tools",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/create-speech-enabled-apps/6-speech-synthesis-markup",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:55.742Z",
+  "originalHtmlSha256": "c1c2cc6a78bf38304de18fcc7b3290b53f426293108bb2a18b74836996acc5ad",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

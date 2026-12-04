@@ -1,0 +1,13 @@
+{
+  "id": "analyze-content-ai-api--06-knowledge-check",
+  "title": "Module assessment",
+  "learningPath": "Extract insights from visual data on Azure",
+  "module": "Create an Azure Content Understanding client application",
+  "unitOrder": 6,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-content-ai-api/06-knowledge-check",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:24:06.922Z",
+  "originalHtmlSha256": "96fa9fafcfac3ef5dfc12028790c08aa5195d395896a751e42d29eceb0732950",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

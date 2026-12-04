@@ -1,0 +1,13 @@
+{
+  "id": "build-agent-workflows-microsoft-foundry--7-maintain-workflows",
+  "title": "Maintain Workflows in Microsoft Foundry",
+  "learningPath": "Develop AI agents on Azure",
+  "module": "Build agent-driven workflows using Microsoft Foundry",
+  "unitOrder": 7,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/build-agent-workflows-microsoft-foundry/7-maintain-workflows",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:46.778Z",
+  "originalHtmlSha256": "6435674cf9bbfa85269f210ecfc78db4dc0b29b3fe2e2b02c145f594af598ddc",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}

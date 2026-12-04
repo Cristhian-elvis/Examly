@@ -1,0 +1,13 @@
+{
+  "id": "analyze-text-ai-language--1-introduction",
+  "title": "Introduction",
+  "learningPath": "Develop natural language solutions in Azure",
+  "module": "Analyze text with Azure Language in Foundry Tools",
+  "unitOrder": 1,
+  "sourceUrl": "https://learn.microsoft.com/en-us/training/modules/analyze-text-ai-language/1-introduction",
+  "source": "Microsoft Learn",
+  "language": "en-us",
+  "capturedAt": "2026-12-01T02:23:51.460Z",
+  "originalHtmlSha256": "42c921a28189ca0091a68ee0ab760f97786bb6974006ea2fa0088fa0da42fb7a",
+  "extraction": "HTML snapshot preserved; Markdown generated from the Text and images panel."
+}
